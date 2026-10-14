@@ -227,11 +227,11 @@ A45|Paleface Attack|d4 Nf6 f3|4d9c5412b6fab53bb458ce5318a67cb3
 A45|Indian Defense: Gibbins-Weidenhagen Gambit|d4 Nf6 g4|3bc2ea5f6b4aab954f205e4fe722045b
 A45|Canard Opening|d4 Nf6 f4|dcf249d011a42262857fc14e02c17134
 A45|Indian Defense: Omega Gambit|d4 Nf6 e4|e3c23bbbc982afd70d103a4cb327ddb4
+A50|Indian Defense: Normal Variation|d4 Nf6 c4|0a732613dcc9bb9ab113f80f558704d4
 A45|Basque Opening|d4 Nf6 b3|b0e2e0f0e90b1a4f3d43f41dabcb2136
 A45|Indian Defense: Accelerated London System|d4 Nf6 Bf4|6c7c1d83d20027ed70a8fb381b36b916
 A45|Indian Defense: Pawn Push Variation|d4 Nf6 d5|ee9305cd1a9d4b59a83ef224d056ae19
 A45|Trompowsky Attack|d4 Nf6 Bg5|e8508fa0e5959a3752e6b8411900f62d
-A50|Indian Defense: Normal Variation|d4 Nf6 c4|0a732613dcc9bb9ab113f80f558704d4
 A46|Indian Defense: Knights Variation|d4 Nf6 Nf3|f17ab5c1d7af1b109b956ef47f92ba94
 A01|Nimzo-Larsen Attack: Graz Attack|b3 d5 Ba3|30fffbaa1ebedafe5edf495174902882
 A20|English Opening: King's English Variation, Nimzowitsch Variation|c4 e5 Nf3|12092ac45b4ad31268f12664cb1f8345
@@ -427,16 +427,16 @@ A43|Benoni Defense: Cormorant Gambit|d4 c5 dxc5 b6|9f8f7fc069f9d7097b52be9e6a1ed
 A40|Queen's Pawn Game: Anglo-Slav Opening|d4 c6 c4 d6|2ef5f6cce15cdabd0b150c7dbaf14454
 A45|Indian Defense: Gibbins-Weidenhagen Gambit, Oshima Defense|d4 Nf6 g4 e5|12eafdeebee41390ba7fc8783fe0b403
 A45|Indian Defense: Gibbins-Weidenhagen Gambit Accepted|d4 Nf6 g4 Nxg4|2bf240058e0c367024c21a0393a39551
-A45|Trompowsky Attack: Classical Defense|d4 Nf6 Bg5 e6|61a07b413cc59710f77d07701f76fa65
 A50|Mexican Defense|d4 Nf6 c4 Nc6|a517fd5437362609cd1d7029defeb9ab
 A51|Indian Defense: Budapest Gambit|d4 Nf6 c4 e5|a0198c606664c9be60ba9833bf633e12
-A53|Old Indian Defense|d4 Nf6 c4 d6|da0ad804508ddc330740260ae8f3f8d1
 A56|Benoni Defense|d4 Nf6 c4 c5|2f9cbb1d809f0c99b5434b0af1a3af0e
+A53|Old Indian Defense|d4 Nf6 c4 d6|da0ad804508ddc330740260ae8f3f8d1
 A50|Indian Defense: Pyrenees Gambit|d4 Nf6 c4 b5|a4c8523d140eb9e6738d7ab33435f5f2
 A50|Slav Indian|d4 Nf6 c4 c6|52a079a4e51b676a6e3fd934f08bf7e3
 A50|Queen's Indian Accelerated|d4 Nf6 c4 b6|2b6d3802c33393fa0a2e2f9a751676c6
 A50|Indian Defense: Medusa Gambit|d4 Nf6 c4 g5|c2b57d36df06566a5f540b8109362e52
 E60|Indian Defense: West Indian Defense|d4 Nf6 c4 g6|9783290f11f068d153aadc397214ad5b
+A45|Trompowsky Attack: Classical Defense|d4 Nf6 Bg5 e6|61a07b413cc59710f77d07701f76fa65
 A46|Indian Defense: Spielmann-Indian|d4 Nf6 Nf3 c5|cad587b2291343a45349d522a4dc28e8
 A46|Indian Defense: Wade-Tartakower Defense|d4 Nf6 Nf3 d6|fae36f155c4521a14615fc04e0736c66
 A46|Indian Defense: Czech-Indian|d4 Nf6 Nf3 c6|d6286e0e569d74311ef31b0fb55c3bfc
@@ -720,9 +720,6 @@ A40|Polish Defense: Spassky Gambit Accepted|d4 b5 e4 Bb7 Bxb5|077d6786a334d0686e
 A45|Indian Defense: Gedult Attack|d4 Nf6 f3 d5 g4|4bbf07ae62db883e68097f5e7d754f98
 A45|Indian Defense: Paleface Attack, Blackmar-Diemer Gambit Deferred|d4 Nf6 f3 d5 e4|a09041bd45d928ca565b4dc972067e12
 A45|Queen's Pawn Game: Veresov, Richter Attack|d4 Nf6 f3 d5 Nc3|bdd52b10b0b3ef34f3e7687b40719f2b
-A45|Trompowsky Attack: Classical Defense, Big Center Variation|d4 Nf6 Bg5 e6 e4|0dbc4e2c05ad74d05d9135621184b428
-A45|Trompowsky Attack: Raptor Variation|d4 Nf6 Bg5 Ne4 h4|0114b43c1caae08d65f0e9172681a872
-A45|Trompowsky Attack: Edge Variation|d4 Nf6 Bg5 Ne4 Bh4|1179f74d6ce6dd7ecc9f0be6239087ee
 A51|Indian Defense: Budapest Gambit Accepted|d4 Nf6 c4 e5 dxe5|8442cac9490c5fe3906f144b1a1dff51
 E00|Indian Defense: Seirawan Attack|d4 Nf6 c4 e6 Bg5|0e4a371a0423a55750922c81404baced
 E00|Indian Defense|d4 Nf6 c4 e6 Qb3|1cae1d2e28c5678f2a814376316a3d13
@@ -736,6 +733,9 @@ E60|King's Indian Defense: Fianchetto Variation, Immediate Fianchetto|d4 Nf6 c4 
 E60|Indian Defense: Anti-Grünfeld, Basman-Williams Attack|d4 Nf6 c4 g6 h4|5a0a154bde9e82d438f5d14f778f05f9
 E60|Indian Defense: Anti-Grünfeld, Alekhine Variation|d4 Nf6 c4 g6 f3|8b684af44187eba30baf730645549d1e
 E61|King's Indian Defense|d4 Nf6 c4 g6 Nc3|9f51c819ebae1cf31d7cd75e69f42cac
+A45|Trompowsky Attack: Classical Defense, Big Center Variation|d4 Nf6 Bg5 e6 e4|0dbc4e2c05ad74d05d9135621184b428
+A45|Trompowsky Attack: Raptor Variation|d4 Nf6 Bg5 Ne4 h4|0114b43c1caae08d65f0e9172681a872
+A45|Trompowsky Attack: Edge Variation|d4 Nf6 Bg5 Ne4 Bh4|1179f74d6ce6dd7ecc9f0be6239087ee
 A46|Indian Defense: London System|d4 Nf6 Nf3 e6 Bf4|4ee6fed0cc12bc7b2d4dbad97b016ca3
 A46|Torre Attack: Classical Defense|d4 Nf6 Nf3 e6 Bg5|063656dcde1fcf6a75d2e938471533ff
 A46|Yusupov-Rubinstein System|d4 Nf6 Nf3 e6 e3|0f68e0ddb732bfcc670c320d84ca1a51
@@ -952,6 +952,7 @@ B07|Czech Defense|e4 d6 d4 Nf6 Nc3 c6|ffd8b83b13aa6d4822bd5383ec7a05e2
 B07|Lion Defense|e4 d6 d4 Nf6 Nc3 Nbd7|e8717552dd9de27aa7482cf07fd0b90a
 B07|Pirc Defense|e4 d6 d4 Nf6 Nc3 g6|1da752c592c11a4386975c47f0de4e48
 B00|Rat Defense: Fuller Gambit|e4 d6 f4 d5 exd5 Nf6|314c7720489e00d63ef634ca17f04ce5
+B21|Sicilian Defense: McDonnell Attack|e4 c5 f4 Nc6 Nf3 e6|d0ff68751509aca2ce7488834320c6ae
 B21|Bird Opening: Dutch Variation, Batavo Gambit|e4 c5 f4 d5 Nf3 dxe4|559c9a8dca6c524df5a81eb9394c6c7a
 B21|Sicilian Defense: McDonnell Attack, Tal Gambit|e4 c5 f4 d5 exd5 Nf6|5e5d87567339ae330485c2041cbffec3
 B21|Sicilian Defense: Smith-Morra Gambit Declined, Center Formation|e4 c5 d4 cxd4 c3 e5|f30af7e602d4da2aabd0541a6ed3dc42
@@ -1070,7 +1071,6 @@ A43|Benoni Defense: Woozle|d4 c5 d5 Nf6 Nc3 Qa5|1a3b8e55e2bcb4cabb34edc85b97622a
 A43|Benoni Defense: Zilbermints-Benoni Gambit, Tamarkin Countergambit|d4 c5 Nf3 cxd4 b4 e5|f80afbd70c6f725dbd7d60284b7124f6
 A40|Slav Indian: Kudischewitsch Gambit|d4 c6 Nf3 Nf6 c4 b5|04e1b41d28b3362268e0f3e6edc41a14
 A40|English Defense: Eastbourne Gambit|d4 b6 c4 Bb7 Nc3 e5|7aad34257362f3feeddf28cc5d86eb9c
-A45|Trompowsky Attack: Borg Variation|d4 Nf6 Bg5 Ne4 Bf4 g5|22e111401db42c05460e82df8832780b
 A52|Indian Defense: Budapest Gambit Accepted, Main Line|d4 Nf6 c4 e5 dxe5 Ng4|b3ca5a8389fde2e9eff101df1c6caeca
 A51|Indian Defense: Budapest Gambit Accepted, Fajarowicz Defense|d4 Nf6 c4 e5 dxe5 Ne4|7fc91792c088972c37921d7a0ecde5d0
 E12|Queen's Indian Defense|d4 Nf6 c4 e6 Nf3 b6|e08faf1d7022a2c70a678cd0f19acb28
@@ -1080,23 +1080,24 @@ E10|Indian Defense: Döry Indian|d4 Nf6 c4 e6 Nf3 Ne4|4bde4a8dd1084c4035bf376010
 E00|Catalan Opening: Hungarian Gambit|d4 Nf6 c4 e6 g3 e5|31cdeffdbe965dc31a3db94d9c68f424
 E00|Catalan Opening|d4 Nf6 c4 e6 g3 d5|4357a090a36e737c67c1953edf6bf526
 E20|Nimzo-Indian Defense|d4 Nf6 c4 e6 Nc3 Bb4|5049a7108123c39346d54669e5b99f52
-A53|Old Indian Defense: Czech Variation, with Nf3|d4 Nf6 c4 d6 Nf3 c6|8948c7f1d7401901633db67c91fcc937
-A54|Old Indian Defense: Tartakower-Indian|d4 Nf6 c4 d6 Nf3 Bg4|cff780a2f25cd4ae31e3cb9479939897
-A53|Old Indian Defense: Janowski Variation|d4 Nf6 c4 d6 Nc3 Bf5|9e0f69aebe9f9a4487cee09b496c20ff
-A54|Old Indian Defense: Ukrainian Variation|d4 Nf6 c4 d6 Nc3 e5|a18ccf49ae4e0ca5e66df13bc440df15
-A53|Old Indian Defense: Czech Variation, with Nc3|d4 Nf6 c4 d6 Nc3 c6|4abec850a4af7582e0b7fcb33ab6b567
 A56|Benoni Defense: Czech Benoni Defense|d4 Nf6 c4 c5 d5 e5|96aa02de592b52a2e2c02e7b77998d62
 A60|Benoni Defense: Modern Variation|d4 Nf6 c4 c5 d5 e6|5cb2a2b41be058905f8d1b494959f21d
 A56|Benoni Defense: Hromádka System|d4 Nf6 c4 c5 d5 d6|cb18c3498f57f96278f02e278384cac9
 A57|Benko Gambit|d4 Nf6 c4 c5 d5 b5|92f2926b7e0c48110e6278373cd28961
 A56|Vulture Defense|d4 Nf6 c4 c5 d5 Ne4|fe52bab7509539df4b20a33ed8b31e82
 A56|Benoni Defense: Weenink Variation|d4 Nf6 c4 c5 dxc5 e6|08dcaa384e63754165a6d5e198b6ac1d
+A53|Old Indian Defense: Czech Variation, with Nf3|d4 Nf6 c4 d6 Nf3 c6|8948c7f1d7401901633db67c91fcc937
+A54|Old Indian Defense: Tartakower-Indian|d4 Nf6 c4 d6 Nf3 Bg4|cff780a2f25cd4ae31e3cb9479939897
+A53|Old Indian Defense: Janowski Variation|d4 Nf6 c4 d6 Nc3 Bf5|9e0f69aebe9f9a4487cee09b496c20ff
+A54|Old Indian Defense: Ukrainian Variation|d4 Nf6 c4 d6 Nc3 e5|a18ccf49ae4e0ca5e66df13bc440df15
+A53|Old Indian Defense: Czech Variation, with Nc3|d4 Nf6 c4 d6 Nc3 c6|4abec850a4af7582e0b7fcb33ab6b567
 E60|Indian Defense: Anti-Grünfeld, Adorjan Gambit|d4 Nf6 c4 g6 d5 b5|c2c59c9588e73cda3abefa4b75a657af
 D70|Neo-Grünfeld Defense: with Nf3|d4 Nf6 c4 g6 Nf3 d5|c40c3eee65827ca1f95679517bc256cd
 D70|Neo-Grünfeld Defense: with g3|d4 Nf6 c4 g6 g3 d5|36afe052f0ddfad70a21d93e2e78437a
 E60|Indian Defense: Anti-Grünfeld, Alekhine Variation, Leko Gambit|d4 Nf6 c4 g6 f3 e5|a05cc8a522067549aed50b8e6485543a
 D70|Neo-Grünfeld Defense: Goglidze Attack|d4 Nf6 c4 g6 f3 d5|3045f5a6bc19e5e2d9cdb149fc01be68
 D80|Grünfeld Defense|d4 Nf6 c4 g6 Nc3 d5|83750948dbabb63ed04b6effefab89c2
+A45|Trompowsky Attack: Borg Variation|d4 Nf6 Bg5 Ne4 Bf4 g5|22e111401db42c05460e82df8832780b
 A46|Torre Attack: Classical Defense, Nimzowitsch Variation|d4 Nf6 Nf3 e6 Bg5 h6|c936582419a935e017b4cf0b8c1cd3f9
 A43|Benoni Defense: Hawk Variation|d4 Nf6 Nf3 c5 d5 c4|db93469fdc01dbcf3feceaf7a058c2bb
 A43|Indian Defense: Pseudo-Benko|d4 Nf6 Nf3 c5 d5 b5|c55c447f660976a550a23aee99d424ed
@@ -1270,8 +1271,8 @@ C15|French Defense: Winawer Variation, Alekhine-Maróczy Gambit|e4 e6 d4 d5 Nc3 
 C15|French Defense: Winawer Variation, Delayed Exchange Variation|e4 e6 d4 d5 Nc3 Bb4 exd5|c536451b6a07a9adfc4ba4053c7451a4
 C11|French Defense: Classical Variation, Steinitz Variation|e4 e6 d4 d5 Nc3 Nf6 e5|f6a234b018bbac5c4e23d146f2e3b807
 C11|French Defense: Classical Variation, Swiss Variation|e4 e6 d4 d5 Nc3 Nf6 Bd3|9d5ebd44a4b1e8117da8447443f4c154
-C11|French Defense: Classical Variation|e4 e6 d4 d5 Nc3 Nf6 Bg5|0376cf73175a796b00a66122d2e624f6
 C11|French Defense: Henneberger Variation|e4 e6 d4 d5 Nc3 Nf6 Be3|62d5a06dfc1a1a83929c1531dbac4c4f
+C12|French Defense, Classical, 4. Bg5|e4 e6 d4 d5 Nc3 Nf6 Bg5|0376cf73175a796b00a66122d2e624f6
 C11|French Defense: Classical Variation, Delayed Exchange Variation|e4 e6 d4 d5 Nc3 Nf6 exd5|a205c3ad6222fa4771d8372f752ce8de
 C00|French Defense: Orthoschnapp Gambit|e4 e6 c4 d5 cxd5 exd5 Qb3|d098c3c21630960d29acd43bf6f5e708
 C00|French Defense: Wing Gambit|e4 e6 Nf3 d5 e5 c5 b4|2c8fc882c46cf8ded8c2b9be896639a8
@@ -1283,6 +1284,7 @@ B08|Pirc Defense: Classical Variation|e4 d6 d4 Nf6 Nc3 g6 Nf3|29e7e3cd001365eaf6
 B07|Pirc Defense: Sveshnikov System|e4 d6 d4 Nf6 Nc3 g6 g3|778fa93f23dd1962a8006064ac9b25d0
 B09|Pirc Defense: Austrian Attack|e4 d6 d4 Nf6 Nc3 g6 f4|02fd41df77ed603f93a9a775393570b7
 B20|Sicilian Defense: Kronberger Variation, Nemeth Gambit|e4 c5 Na3 Nc6 d4 cxd4 Bc4|1984bd4afd201308d51cd87936a04b62
+B21|Sicilian Defense: McDonnell Attack|e4 c5 f4 Nc6 Nf3 e6 d3|a51162aa9c4ebeba1382d7b0b15fa913
 B20|Sicilian Defense: Big Clamp Formation|e4 c5 d3 Nc6 c3 d6 f4|5048fc9764165fb504c23a0a706b6efa
 B21|Sicilian Defense: Smith-Morra Gambit Accepted, Danish Variation|e4 c5 d4 cxd4 c3 dxc3 Nf3|70e3de87c7d1be40727714f54059b33c
 B21|Sicilian Defense: Smith-Morra Gambit Declined, Dubois Variation|e4 c5 d4 cxd4 c3 d3 c4|97aadb6d1173cc1592e0340ce92ab493
@@ -1296,6 +1298,7 @@ B28|Sicilian Defense: O'Kelly Variation, Normal System, Smith-Morra Line|e4 c5 N
 B28|Sicilian Defense: O'Kelly Variation, Normal System, Zagorovsky Line|e4 c5 Nf3 a6 d4 cxd4 Qxd4|9f2f04c6f84b2f6338743a8e90422afa
 B28|Sicilian Defense: O'Kelly Variation, Normal System, Cortlever Gambit|e4 c5 Nf3 a6 d4 cxd4 Bc4|bdb87c6659a70154b466e89825ec1e4e
 B23|Sicilian Defense: Closed, Portland Attack|e4 c5 Nc3 Nc6 d3 g6 g4|ab8bf5b2bbf24574f5faa5233c87d330
+B23|Sicilian Defense: Closed|e4 c5 Nc3 e6 Nge2 a6 g3|836badfb8db522b07a8a90b45c0d94b5
 B12|Caro-Kann Defense: Advance Variation, Prins Attack|e4 c6 d4 d5 e5 Bf5 b4|c1ee80268a88a720727ca7841b780e29
 B12|Caro-Kann Defense: Advance Variation, Bronstein Variation|e4 c6 d4 d5 e5 Bf5 Ne2|d2fed3a15c43b101ad3e50dae7f32ff2
 B12|Caro-Kann Defense: Advance Variation, Short Variation|e4 c6 d4 d5 e5 Bf5 Nf3|8af412340d0d44417a3b136695cb8957
@@ -1368,7 +1371,6 @@ D00|Blackmar-Diemer Gambit: Rasa-Studier Gambit|d4 d5 e4 dxe4 Nc3 Nf6 Be3|5dabec
 D00|Blackmar-Diemer Gambit: von Popiel Gambit|d4 d5 e4 dxe4 Nc3 Nf6 Bg5|bd287d2aab288fbff6065f86c8cfcc39
 A45|Indian Defense: Gibbins-Weidenhagen Gambit, Maltese Falcon|d4 Nf6 g4 Nxg4 f3 Nf6 e4|2a83431466fd0e9bfb7aa60eafa4d2da
 A45|Indian Defense: Omega Gambit, Arafat Gambit|d4 Nf6 e4 Nxe4 Bd3 Nf6 Bg5|1235403a4f2a4eb2a4d0f8f6af780a81
-A45|Trompowsky Attack: Poisoned Pawn Variation|d4 Nf6 Bg5 c5 d5 Qb6 Nc3|4b34bbd6f3c4ce4c268e9e91e94c2c56
 A50|Mexican Defense: Horsefly Gambit|d4 Nf6 c4 Nc6 d5 Ne5 f4|31ef492078fd60dee4848d61b808d88b
 A52|Indian Defense: Budapest Gambit Accepted, Main Line, Rubinstein Variation|d4 Nf6 c4 e5 dxe5 Ng4 Bf4|6e627576d7ed002d4e3a67805e1fa055
 A52|Indian Defense: Budapest Gambit Accepted, Main Line, Adler Variation|d4 Nf6 c4 e5 dxe5 Ng4 Nf3|aa7b8d554ca62af65464db32096fef0f
@@ -1396,10 +1398,6 @@ E20|Nimzo-Indian Defense: Romanishin Variation|d4 Nf6 c4 e6 Nc3 Bb4 g3|9233386d0
 E20|Nimzo-Indian Defense: Kmoch Variation|d4 Nf6 c4 e6 Nc3 Bb4 f3|9e0331b7a54cdea64244d9dc549ac33c
 E40|Nimzo-Indian Defense: Rubinstein System|d4 Nf6 c4 e6 Nc3 Bb4 e3|ab1c1fa027a1a60f44e9a25c3c76d8a9
 E20|Nimzo-Indian Defense: Dilworth Gambit|d4 Nf6 c4 e6 Nc3 Bb4 e4|0da97301d2d8083e6228e1a1812acc60
-A53|Old Indian Defense: Janowski Variation, Fianchetto Variation|d4 Nf6 c4 d6 Nc3 Bf5 g3|4e9d225c792f7ebd03ec583002b8d43c
-A53|Old Indian Defense: Janowski Variation, Main Line|d4 Nf6 c4 d6 Nc3 Bf5 f3|6f184e0a06ee1e877045763647283014
-A53|Old Indian Defense: Janowski Variation, Grinberg Gambit|d4 Nf6 c4 d6 Nc3 Bf5 e4|1091ab10d7600711572a2d82e68e0068
-A54|Old Indian Defense: Two Knights Variation|d4 Nf6 c4 d6 Nc3 e5 Nf3|308a55f4fa5e4978fb76b2558759b60d
 A57|Benko Gambit Declined: Bishop Attack|d4 Nf6 c4 c5 d5 b5 Bg5|42ba726a5c362097de6faf5f012b1210
 A57|Benko Gambit Declined: Sosonko Variation|d4 Nf6 c4 c5 d5 b5 a4|6511533285212446fc1a5b7b9326b51d
 A57|Benko Gambit Declined: Main Line|d4 Nf6 c4 c5 d5 b5 Nf3|4405dac37c43f75abf94e31a8fe53a6e
@@ -1407,6 +1405,10 @@ A57|Benko Gambit Declined: Pseudo-Sämisch|d4 Nf6 c4 c5 d5 b5 f3|2a6671f94299dff
 A57|Benko Gambit Declined: Quiet Line|d4 Nf6 c4 c5 d5 b5 Nd2|ad38f6997dc80386444a21907f7fb269
 A57|Benko Gambit: Mutkin Countergambit|d4 Nf6 c4 c5 d5 b5 g4|004eb258940b136e5d712f08a3f1d43a
 A57|Benko Gambit Declined: Hjørring Countergambit|d4 Nf6 c4 c5 d5 b5 e4|b4ac126f931fab4c533713c349e347d1
+A53|Old Indian Defense: Janowski Variation, Fianchetto Variation|d4 Nf6 c4 d6 Nc3 Bf5 g3|4e9d225c792f7ebd03ec583002b8d43c
+A53|Old Indian Defense: Janowski Variation, Main Line|d4 Nf6 c4 d6 Nc3 Bf5 f3|6f184e0a06ee1e877045763647283014
+A53|Old Indian Defense: Janowski Variation, Grinberg Gambit|d4 Nf6 c4 d6 Nc3 Bf5 e4|1091ab10d7600711572a2d82e68e0068
+A54|Old Indian Defense: Two Knights Variation|d4 Nf6 c4 d6 Nc3 e5 Nf3|308a55f4fa5e4978fb76b2558759b60d
 E60|King's Indian Defense: Santasiere Variation|d4 Nf6 c4 g6 Nf3 Bg7 b4|5200742042768292f0fa3458a7c3c39e
 E60|King's Indian Defense: Fianchetto Variation|d4 Nf6 c4 g6 Nf3 Bg7 g3|cda803ff11ed0db2a50b628161bf8fd0
 D80|Grünfeld Defense: Stockholm Variation|d4 Nf6 c4 g6 Nc3 d5 Bg5|c8f0b1a495cdb789c564637159561a14
@@ -1417,6 +1419,7 @@ D80|Grünfeld Defense: Zaitsev Gambit|d4 Nf6 c4 g6 Nc3 d5 h4|01027e22818c7d19d24
 D80|Grünfeld Defense: Gibbon Gambit|d4 Nf6 c4 g6 Nc3 d5 g4|6651957da1f7cdd1bb24ed17c814c5a8
 D80|Grünfeld Defense: Lutikov Variation|d4 Nf6 c4 g6 Nc3 d5 f3|d1eb3dff62c0127088c9286df235bae4
 E70|King's Indian Defense: Normal Variation|d4 Nf6 c4 g6 Nc3 Bg7 e4|aafb7fa087174aa05e24ebc166a4fac3
+A45|Trompowsky Attack: Poisoned Pawn Variation|d4 Nf6 Bg5 c5 d5 Qb6 Nc3|4b34bbd6f3c4ce4c268e9e91e94c2c56
 A46|Torre Attack: Wagner Gambit|d4 Nf6 Nf3 e6 Bg5 c5 e4|945a44065ec71207b8fd0e946632474e
 A46|Queen's Pawn Game: Veresov Attack, Classical Defense|d4 Nf6 Nf3 e6 Nc3 d5 Bg5|b1907fae510e7c97d7775ab255072a5a
 A48|London System|d4 Nf6 Nf3 g6 Bf4 Bg7 e3|fd631f82e454f0fb6015d5cf891f43c0
@@ -1584,10 +1587,11 @@ C10|French Defense: Rubinstein Variation, Ellis Gambit|e4 e6 d4 d5 Nc3 dxe4 Nxe4
 C10|French Defense: Rubinstein Variation, Maric Variation|e4 e6 d4 d5 Nc3 dxe4 Nxe4 Qd5|28133a0b764cfe78811aa104c4a8b777
 C12|French Defense: McCutcheon Variation|e4 e6 d4 d5 Nc3 Nf6 Bg5 Bb4|9bfa2193e56d9e76610876ac4c5024cc
 C13|French Defense: Classical Variation, Normal Variation|e4 e6 d4 d5 Nc3 Nf6 Bg5 Be7|e8927b9cd4902be161e4e6c8c9388435
-C11|French Defense: Classical Variation, Burn Variation|e4 e6 d4 d5 Nc3 Nf6 Bg5 dxe4|e1b9e4220ccbdf0f9c1513d4a0c9482e
+C13|French Defense: Classical Variation, Burn Variation|e4 e6 d4 d5 Nc3 Nf6 Bg5 dxe4|e1b9e4220ccbdf0f9c1513d4a0c9482e
 C00|French Defense: St. George Defense, St. George Gambit|e4 e6 d4 a6 c4 b5 cxb5 axb5|d26fed448a78d1efe725c87d570ebb42
 B07|Lion Defense: Anti-Philidor, Lion's Cave|e4 d6 d4 Nf6 Nc3 Nbd7 f4 e5|2748f2c13c747644b1895e1629c418b8
 B08|Pirc Defense: Classical Variation|e4 d6 d4 Nf6 Nc3 g6 Nf3 Bg7|f5c724407cdbadaa210b0b8186862db3
+B21|Sicilian Defense: McDonnell Attack|e4 c5 f4 Nc6 Nf3 g6 Bb5 Bg7|107f37c1510540b7cb4d3610ee482114
 B21|Sicilian Defense: Smith-Morra Gambit Accepted, Fianchetto Defense|e4 c5 d4 cxd4 c3 dxc3 Nxc3 g6|d45245a99cfff928c91a1bd621d15abb
 B22|Sicilian Defense: Alapin Variation, Smith-Morra Declined|e4 c5 c3 Nf6 e5 Nd5 d4 cxd4|6787884571e96055b98dc9cbb99d5c44
 B20|Sicilian Defense: Gloria Variation|e4 c5 c4 d6 Nc3 Nc6 g3 h5|62e5836b1dabeed4ef28e1b22efc6bc6
@@ -1612,6 +1616,7 @@ B28|Sicilian Defense: O'Kelly Variation, Normal System, Taimanov Line|e4 c5 Nf3 
 B28|Sicilian Defense: O'Kelly Variation, Venice System, Gambit Line|e4 c5 Nf3 a6 c3 d5 exd5 Nf6|d737f2f6ecaf2e2508d3abfd690b8f6e
 B29|Sicilian Defense: Nimzowitsch Variation, Exchange Variation|e4 c5 Nf3 Nf6 e5 Nd5 Nc3 Nxc3|7cda2f3a87fd6cacd6cc8eb10c8a36c9
 B24|Sicilian Defense: Closed|e4 c5 Nc3 Nc6 g3 g6 Bg2 Bg7|33e1ba9aa63897242cce0cff25768c12
+B23|Sicilian Defense: Closed|e4 c5 Nc3 e6 f4 Nc6 Nf3 d5|10b3d2f4b6d2687c7ab301dde5cc91f3
 B12|Caro-Kann Defense: Advance Variation, Van der Wiel Attack, Dreyev Defense|e4 c6 d4 d5 e5 Bf5 Nc3 Qb6|a127bfca874e1aa4c50b212a1c1f81a9
 B13|Caro-Kann Defense: Exchange Variation|e4 c6 d4 d5 exd5 cxd5 Nf3 Nc6|c0237f84662e79d5ff470d5bb1209220
 B17|Caro-Kann Defense: Karpov Variation|e4 c6 d4 d5 Nd2 dxe4 Nxe4 Nd7|cee4a98e901f61ea11a56312942e79ef
@@ -1642,6 +1647,7 @@ A83|Dutch Defense: Staunton Gambit, Chigorin Variation|d4 f5 e4 fxe4 Nc3 Nf6 Bg5
 A83|Dutch Defense: Staunton Gambit, Nimzowitsch Variation|d4 f5 e4 fxe4 Nc3 Nf6 Bg5 b6|8669e0b38f622f6520ddff58925f2425
 A40|English Defense: Perrin Variation|d4 e6 c4 b6 e4 Bb7 Bd3 Nc6|c21e2aa0955ccf3a32afab6c55ba738f
 D06|Queen's Gambit Declined: Baltic Defense, Pseudo-Chigorin|d4 d5 c4 Bf5 Nc3 e6 Nf3 Nc6|15ee37cf9cc2cc8f4f8414646325aaeb
+D07|Queen's Gambit Declined: Chigorin Defense|d4 d5 c4 Nc6 Nc3 e6 Nf3 Nf6|fcb3727e44c12687d01eed36af0a0a8a
 D07|Queen's Gambit Declined: Chigorin Defense, Modern Gambit|d4 d5 c4 Nc6 Nc3 dxc4 Nf3 Nf6|a75fdb0a6b85ca83a52fc9741943a348
 D08|Queen's Gambit Declined: Albin Countergambit, Tartakower Defense|d4 d5 c4 e5 dxe5 d4 Nf3 c5|d02072cb74fe71ba45440f183d27a9b2
 D32|Queen's Gambit Declined: Tarrasch Defense|d4 d5 c4 e6 Nc3 c5 cxd5 exd5|b6f21c5ab9a777e504814b82559b193f
@@ -1680,7 +1686,6 @@ D00|Blackmar-Diemer Gambit Declined: Langeheinicke Defense|d4 d5 e4 dxe4 Nc3 Nf6
 D00|Blackmar-Diemer Gambit Accepted|d4 d5 e4 dxe4 Nc3 Nf6 f3 exf3|94294f3eb2dbf5a8da576ff4a15ac841
 A41|Zukertort Opening: Wade Defense, Chigorin Plan|d4 d6 Nf3 Bg4 c4 Nd7 Qb3 Rb8|2048958723216e9a3bae0986478b3de3
 A41|Robatsch Defense: Rossolimo Variation|d4 d6 Nf3 g6 c4 Bg7 e4 Bg4|b5dfb9812a65bb1eb39c0ed9b6307232
-A45|Trompowsky Attack: Raptor Variation, Hergert Gambit|d4 Nf6 Bg5 Ne4 h4 Nxg5 hxg5 e5|29009678f9affb2563ed860c5fb14265
 A52|Indian Defense: Budapest Gambit Accepted, Main Line, Alekhine Variation, Tartakower Defense|d4 Nf6 c4 e5 dxe5 Ng4 e4 d6|47274841fe4b21883f4944ab2bb1567d
 A52|Indian Defense: Budapest Gambit Accepted, Main Line, Alekhine Variation, Abonyi Variation|d4 Nf6 c4 e5 dxe5 Ng4 e4 Nxe5|ad3bde1b56d95c2c107a2222b9b4368c
 D30|Queen's Gambit Declined: Vienna Variation|d4 Nf6 c4 e6 Nf3 d5 Bg5 Bb4|db4d6e7c26bcb545eb7b72e6e1178f7e
@@ -1712,6 +1717,7 @@ E60|Grünfeld Defense: Counterthrust Variation|d4 Nf6 c4 g6 g3 Bg7 Bg2 d5|b275de
 D85|Grünfeld Defense: Exchange Variation|d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5|5b546ab8ca61333b1f801c985ad71c2e
 D90|Grünfeld Defense: Three Knights Variation|d4 Nf6 c4 g6 Nc3 d5 Nf3 Bg7|3a2ff456ed0a0d749fa57be81a12c21f
 E70|King's Indian Defense: Normal Variation|d4 Nf6 c4 g6 Nc3 Bg7 e4 d6|fa56079e5e1ba98216bb94aa9b26c5d2
+A45|Trompowsky Attack: Raptor Variation, Hergert Gambit|d4 Nf6 Bg5 Ne4 h4 Nxg5 hxg5 e5|29009678f9affb2563ed860c5fb14265
 A47|Marienbad System|d4 Nf6 Nf3 b6 g3 Bb7 Bg2 c5|ab56772c3fec45eee4bd2b0c35e0761e
 A48|London System|d4 Nf6 Nf3 g6 Bf4 Bg7 e3 d6|9527e7ea0c927c1bb383519c16e3ce9a
 A48|Torre Attack: Fianchetto Defense, Euwe Variation|d4 Nf6 Nf3 g6 Bg5 Bg7 Nbd2 c5|b638c19d8d509f3fe12a277210f9ffba
@@ -1931,6 +1937,7 @@ B43|Sicilian Defense: Kan Variation, Knight Variation|e4 c5 Nf3 e6 d4 cxd4 Nxd4 
 B54|Sicilian Defense: Modern Variations, Ginsberg Gambit|e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Bc4|10c84cd0c1afdfbbe1b950a26bf82c7f
 B54|Sicilian Defense: Prins Variation|e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 f3|6b7b7cdbf052ef9df68c6f5ef784b415
 B52|Sicilian Defense: Moscow Variation, Sokolsky Variation|e4 c5 Nf3 d6 Bb5 Bd7 Bxd7 Qxd7 c4|08482da7a400201334c9dc1262d1f7ca
+B23|Sicilian Defense: Closed|e4 c5 Nc3 e6 f4 Nc6 Nf3 d5 Bb5|f3280796b6bf5d5b25c7e4486963ccdb
 B23|Sicilian Defense: Closed, Carlsen Variation|e4 c5 Nc3 d6 d4 cxd4 Qxd4 Nc6 Qd2|fd0e6825ea65dded2f772f9e6a3f858d
 B12|Caro-Kann Defense: Advance, Short Variation|e4 c6 d4 d5 e5 Bf5 c3 e6 Be2|71d96c7bd654d2085ee88edf1e022500
 B12|Caro-Kann Defense: Mieses Attack, Landau Gambit|e4 c6 d4 d5 Bd3 Nf6 e5 Nfd7 e6|bce5f238a499fa0f032c33c35db4c64b
@@ -1951,6 +1958,7 @@ A91|Dutch Defense: Classical Variation, Blackburne Attack|d4 f5 c4 Nf6 g3 e6 Bg2
 A87|Dutch Defense: Leningrad Variation|d4 f5 c4 Nf6 g3 g6 Bg2 Bg7 Nf3|57b6ebf96c6810ecf1f6593a7d732675
 A83|Dutch Defense: Staunton Gambit, Alekhine Variation|d4 f5 e4 fxe4 Nc3 Nf6 Bg5 g6 h4|ae8faecc056a010615e74004fdbd932d
 A83|Dutch Defense: Staunton Gambit, Lasker Variation|d4 f5 e4 fxe4 Nc3 Nf6 Bg5 g6 f3|14078042f8171cc8cff8da0145f2f50c
+D07|Queen's Gambit Declined: Chigorin Defense|d4 d5 c4 Nc6 Nc3 e6 Nf3 Nf6 a3|558826eedc8430fc6e7dcd60558fed8b
 D08|Queen's Gambit Declined: Albin Countergambit, Modern Line|d4 d5 c4 e5 dxe5 d4 Nf3 Nc6 Nbd2|53bcf70766862a27e4f70640237e6d6c
 D09|Queen's Gambit Declined: Albin Countergambit, Fianchetto Variation|d4 d5 c4 e5 dxe5 d4 Nf3 Nc6 g3|7326e4876ca0f499e07029bbba4d49c7
 D30|Queen's Gambit Declined: Tarrasch Defense, Pseudo-Tarrasch Bishop Attack|d4 d5 c4 e6 Nf3 c5 cxd5 exd5 Bg5|2e6fe8a9b89afec4971d39621c823918
@@ -1975,6 +1983,7 @@ D16|Slav Defense: Alapin Variation|d4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4 a4|2919dd340323c
 D15|Slav Defense: Alekhine Variation|d4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4 e3|34a3d177613f6a7b5c10f2ac2ac46a2e
 D15|Slav Defense: Geller Gambit|d4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4 e4|59366af5fcf08b846fa81e15a67cbdc9
 D45|Semi-Slav Defense: Main Line|d4 d5 c4 c6 Nc3 Nf6 e3 e6 Nf3|d4fa6a77c131276bed1c65fb23da7e35
+D23|Queen's Gambit Accepted: Mannheim Variation|d4 d5 c4 dxc4 Nf3 Nf6 Qa4 c6 Qxc4|8510896759caa053fb2af416237340a9
 D24|Queen's Gambit Accepted: Bogoljubow Defense|d4 d5 c4 dxc4 Nf3 Nf6 Nc3 a6 e4|57919f5ff4f421cbd39eedb82750f505
 D05|Queen's Pawn Game: Zukertort Variation|d4 d5 Nf3 c5 e3 Nf6 Nbd2 e6 b3|1bd4d80979c707943082adbb35814700
 D02|Queen's Pawn Game: London System|d4 d5 Nf3 Nf6 Bf4 c5 e3 Nc6 Nbd2|c0fcf022e476d9ca86e822ec12e3c108
@@ -1997,6 +2006,7 @@ E14|Queen's Indian Defense: Spassky System|d4 Nf6 c4 e6 Nf3 b6 e3 Bb7 Bd3|59910e
 E06|Catalan Opening: Closed|d4 Nf6 c4 e6 g3 d5 Bg2 Be7 Nf3|72dd05327eafe9cdeff5954ca62560ca
 E04|Catalan Opening: Open Defense|d4 Nf6 c4 e6 g3 d5 Bg2 dxc4 Nf3|fe69e2b173ddf20353c93a3795f30084
 D35|Queen's Gambit Declined: Exchange Variation, Positional Variation|d4 Nf6 c4 e6 Nc3 d5 cxd5 exd5 Bg5|d5a23b5d560aef7dc5f75061b2cbcb10
+E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation|d4 Nf6 c4 e6 Nc3 Bb4 Qc2 Nc6 Nf3|d468610f007ba1f465e99c1b5a4d45c6
 E36|Nimzo-Indian Defense: Classical Variation, Noa Variation|d4 Nf6 c4 e6 Nc3 Bb4 Qc2 d5 a3|e6ecf8aad04d193a9cf709a6d216bc0a
 E21|Nimzo-Indian Defense: Three Knights Variation, Korchnoi Variation|d4 Nf6 c4 e6 Nc3 Bb4 Nf3 c5 d5|36a5bd30ffce6e1dee0d433f4ce7cbb1
 E47|Nimzo-Indian Defense: Normal Variation|d4 Nf6 c4 e6 Nc3 Bb4 e3 O-O Bd3|acbd2652817dee8e75d065ab05ab6c31
@@ -2004,13 +2014,13 @@ E46|Nimzo-Indian Defense: Reshevsky Variation|d4 Nf6 c4 e6 Nc3 Bb4 e3 O-O Ne2|44
 E50|Nimzo-Indian Defense|d4 Nf6 c4 e6 Nc3 Bb4 e3 O-O Nf3|611dd66e518371d5cd0ed0aa9ab52971
 E42|Nimzo-Indian Defense: Rubinstein System, Rubinstein Variation|d4 Nf6 c4 e6 Nc3 Bb4 e3 c5 Ne2|d2527b2e02ed1f86db8ed736a54a6bbd
 E44|Nimzo-Indian Defense: St. Petersburg Variation|d4 Nf6 c4 e6 Nc3 Bb4 e3 b6 Ne2|1d257f594c63c49bbfc16aa8f9ec8855
-A54|Old Indian Defense: Duz-Khotimirsky Variation|d4 Nf6 c4 d6 Nc3 e5 e3 Nbd7 Bd3|eaec8734619c063cbfeda662e5b18029
-A55|Old Indian Defense: Normal Variation|d4 Nf6 c4 d6 Nc3 Nbd7 e4 e5 Nf3|bc7c3fc383f8c4a23df58165cc7bd015
 A57|Benko Gambit Accepted: Pawn Return Variation|d4 Nf6 c4 c5 d5 b5 cxb5 a6 b6|904be1d726cc1819a7e1de0390f11a50
 A58|Benko Gambit Accepted: Fully Accepted Variation|d4 Nf6 c4 c5 d5 b5 cxb5 a6 bxa6|f63aa0881f7119c16f70b40dbaa8b438
 A57|Benko Gambit Accepted: Dlugy Variation|d4 Nf6 c4 c5 d5 b5 cxb5 a6 f3|6ab140bb1f4dbff364205569349d5b73
 A57|Benko Gambit Accepted: Modern Variation|d4 Nf6 c4 c5 d5 b5 cxb5 a6 e3|bd30fce3615a8f1013f4026e997b5494
 A57|Benko Gambit: Zaitsev System|d4 Nf6 c4 c5 d5 b5 cxb5 a6 Nc3|624a6011a4f4a946eac67b0df3278fe8
+A54|Old Indian Defense: Duz-Khotimirsky Variation|d4 Nf6 c4 d6 Nc3 e5 e3 Nbd7 Bd3|eaec8734619c063cbfeda662e5b18029
+A55|Old Indian Defense: Normal Variation|d4 Nf6 c4 d6 Nc3 Nbd7 e4 e5 Nf3|bc7c3fc383f8c4a23df58165cc7bd015
 D73|Neo-Grünfeld Defense: with g3|d4 Nf6 c4 g6 g3 d5 Bg2 Bg7 Nf3|d42d7fda94ab4193e1da3902dc626c2f
 D85|Grünfeld Defense: Exchange Variation, Nadanian Attack|d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 Na4|0a4c73f577da5f456ae316a9e36c3526
 D91|Grünfeld Defense: Three Knights Variation, Petrosian System|d4 Nf6 c4 g6 Nc3 d5 Nf3 Bg7 Bg5|59a9215d564f985f5ab32eb44d676e27
@@ -2177,6 +2187,7 @@ C13|French Defense: Classical Variation|e4 e6 d4 d5 Nc3 Nf6 Bg5 dxe4 Nxe4 Be7|7e
 B07|Pirc Defense: 150 Attack, Inner Doll Defense|e4 d6 d4 Nf6 Nc3 g6 Be3 c6 Qd2 Bg4|19548a347e809a83d66c6fe4d6b27ea0
 B09|Pirc Defense: Austrian Attack|e4 d6 d4 Nf6 Nc3 g6 f4 Bg7 Nf3 O-O|7dc119c8fd00b8af3778fee1a1eaa916
 B09|Pirc Defense: Austrian Attack, Dragon Formation|e4 d6 d4 Nf6 Nc3 g6 f4 Bg7 Nf3 c5|f2877629b81fe7f9eb10ff7216140cf4
+B21|Sicilian Defense: McDonnell Attack|e4 c5 f4 Nc6 Nf3 g6 Bb5 Bg7 c3 Nf6|758b64861e42fce8bbea55ed712328a9
 B21|Sicilian Defense: Smith-Morra Gambit Accepted, Fianchetto Defense|e4 c5 d4 cxd4 c3 dxc3 Nxc3 Nc6 Nf3 g6|58d908e1d8f1f01f4c256ffb7133f3f6
 B21|Sicilian Defense: Smith-Morra Gambit Accepted, Kan Formation|e4 c5 d4 cxd4 c3 dxc3 Nxc3 e6 Nf3 a6|83c2ddd7fe8032dfcc4ea99f2dcf4ce9
 B21|Sicilian Defense: Smith-Morra Gambit Accepted, Fianchetto Defense|e4 c5 d4 cxd4 c3 dxc3 Nxc3 d6 Nf3 g6|9e1f9e46e178319d7f347a7f924f5a9c
@@ -2301,6 +2312,7 @@ E45|Nimzo-Indian Defense: St. Petersburg Variation, Fischer Variation|d4 Nf6 c4 
 E44|Nimzo-Indian Defense: St. Petersburg Variation, American Variation|d4 Nf6 c4 e6 Nc3 Bb4 e3 b6 Ne2 Ne4|aea3ae8be06a1a61a550cf2620f3e81e
 A56|Benoni Defense: King's Indian System|d4 Nf6 c4 c5 d5 e5 Nc3 d6 e4 g6|dd3809b02f269871b6d2189b533a025f
 A60|Benoni Defense: Modern Variation, Snake Variation|d4 Nf6 c4 c5 d5 e6 Nc3 exd5 cxd5 Bd6|b3a8ae2ee54e2b14c360dc727ea0771e
+A31|English Opening: Symmetrical Variation, Anti-Benoni Variation, Kasparov-Vaganian Gambit|d4 Nf6 c4 c5 Nf3 cxd4 Nxd4 e5 Nb5 d5|ec052c64b0e91a3b62f6533614abc4a4
 E64|King's Indian Defense: Fianchetto Variation, Pterodactyl Variation|d4 Nf6 c4 g6 Nf3 Bg7 g3 c5 Bg2 Qa5|9a529a0c12689635de322254149cd838
 D71|Neo-Grünfeld Defense: Exchange Variation|d4 Nf6 c4 g6 g3 Bg7 Bg2 d5 cxd5 Nxd5|70f4636dad00f50fbbb331e18ad78362
 D83|Grünfeld Defense: Brinckmann Attack, Grünfeld Gambit|d4 Nf6 c4 g6 Nc3 d5 Bf4 Bg7 e3 O-O|d359801ef0066f51e03ac5171b0b07d2
@@ -2488,6 +2500,7 @@ B15|Caro-Kann Defense: Forgacs Variation|e4 c6 d4 d5 Nc3 dxe4 Nxe4 Nf6 Nxf6 exf6
 B03|Alekhine Defense: Modern Variation, Alekhine Gambit|e4 Nf6 e5 Nd5 d4 d6 c4 Nb6 Nf3 Bg4 Be2|dff13ddafff32101636bd971e2b62c05
 B05|Alekhine Defense: Modern Variation, Vitolins Attack|e4 Nf6 e5 Nd5 d4 d6 Nf3 Bg4 c4 Nb6 d5|38b3a058bbb468920c9d766429f76169
 B02|Alekhine Defense: Hunt Variation, Lasker Simul Gambit|e4 Nf6 e5 Nd5 c4 Nb6 c5 Nd5 Bc4 e6 Nc3|2d707621ac2332385e75cf8183264797
+D30|Queen's Gambit Declined|d4 d5 c4 e6 Nf3 c6 Qc2 dxc4 Qxc4 Nf6 g3|902d05fd5caf5b4835e27c0a8ef22a0b
 D53|Queen's Gambit Declined|d4 d5 c4 e6 Nf3 Nf6 Nc3 dxc4 Bg5 Be7 e4|2f55ea4d8d63dfe6e36c4559c23d90a4
 D33|Tarrasch Defense: Rubinstein System|d4 d5 c4 e6 Nc3 c5 cxd5 exd5 Nf3 Nc6 g3|a8359725549f8927ae2f8b0446fe26b5
 D45|Semi-Slav Defense: Rubinstein System|d4 d5 c4 e6 Nc3 c6 Nf3 Nf6 e3 Nbd7 Ne5|2e2320016b524f1c0da045e31b721a89
@@ -2509,6 +2522,7 @@ D15|Slav Defense: Geller Gambit|d4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4 e4 b5 e5|3fae1703e9
 D46|Semi-Slav Defense: Main Line|d4 d5 c4 c6 Nc3 Nf6 e3 e6 Nf3 Nbd7 Bd3|29465925ba3e73e1ce14a4ef3cb144f2
 D45|Semi-Slav Defense: Stoltz Variation|d4 d5 c4 c6 Nc3 Nf6 e3 e6 Nf3 Nbd7 Qc2|175c9d8916a952a911fcc78bd8b8bdb7
 D22|Queen's Gambit Accepted: Alekhine Defense, Alatortsev Variation|d4 d5 c4 dxc4 Nf3 a6 e3 Bg4 Bxc4 e6 d5|0f625dfc484fa155e50eedd908b5699f
+D23|Queen's Gambit Accepted: Mannheim Variation|d4 d5 c4 dxc4 Nf3 Nf6 Qa4 c6 Qxc4 e6 Qc2|c3b726613dade331288c83aa327ce31e
 D26|Queen's Gambit Accepted: Classical Defense, Normal Line|d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O|88df3937a01ac839c6457a64e0c44a7b
 D20|Queen's Gambit Accepted: Old Variation, Billinger Gambit|d4 d5 c4 dxc4 e3 e5 Bxc4 exd4 Qb3 Qe7 a3|40c9b9558bd7dcda7d6e6c97f97ac801
 D20|Queen's Gambit Accepted: Old Variation, Korchnoi Gambit|d4 d5 c4 dxc4 e3 e5 Bxc4 exd4 Qb3 Qe7 Kf1|ff91ef596bf9a114c4e740da32d9df83
@@ -2523,7 +2537,7 @@ D11|Slav Defense: Modern Line|d4 d5 Nf3 Nf6 g3 c6 Bg2 Bg4 O-O Nbd7 c4|79a1110ced
 D05|Queen's Pawn Game: Colle System|d4 d5 Nf3 Nf6 e3 e6 b3 c5 Bb2 Nc6 Bd3|50710d702b61f7b1a4a2e6dcd02aec6f
 D05|Queen's Pawn Game: Colle System|d4 d5 Nf3 Nf6 e3 e6 b3 c5 Bb2 Nc6 Nbd2|7a401e436084c961eb83039adf75720e
 D00|Blackmar-Diemer Gambit Accepted: Euwe Defense, Duthilleul Gambit|d4 d5 e4 dxe4 Nc3 Nf6 f3 exf3 Nxf3 e6 Bd3|5c6dc5795f1b60a5844ae3a3a501e2a6
-A45|Trompowsky Attack: Edge Variation, Hergert Gambit|d4 Nf6 Bg5 Ne4 Bh4 d5 f3 Nf6 Nc3 Bf5 e4|a16b8446f0aabaf48a3e5ded8bdde48c
+D30|Queen's Gambit Declined: Traditional Variation|d4 Nf6 c4 e6 Nf3 d5 Bg5 dxc4 Qa4 c6 Qxc4|a0b36347e10419f16b6d3928561761a9
 E14|Queen's Indian Defense, with e3|d4 Nf6 c4 e6 Nf3 d5 e3 b6 Nc3 Bd6 Bd3|31d051bd662c8a066dd02e2b92371f91
 D41|Queen's Gambit Declined: Semi-Tarrasch Defense|d4 Nf6 c4 e6 Nf3 d5 Nc3 c5 cxd5 Nxd5 g3|c94c3fbee65699e86508923c7a975d9b
 D41|Queen's Gambit Declined: Semi-Tarrasch Defense, Pillsbury Variation|d4 Nf6 c4 e6 Nf3 d5 Nc3 c5 cxd5 Nxd5 e3|a3778020bbe78b831c63ab50322603b1
@@ -2537,6 +2551,8 @@ E03|Catalan Opening: Open Defense|d4 Nf6 c4 e6 g3 d5 Bg2 dxc4 Qa4 Nbd7 Qxc4|cc99
 E11|Bogo-Indian Defense: Retreat Variation|d4 Nf6 c4 e6 g3 Bb4 Bd2 Be7 Bg2 d5 Nf3|0846f9a809cfe703bd32e6a164445a56
 D54|Queen's Gambit Declined: Neo-Orthodox Variation|d4 Nf6 c4 e6 Nc3 d5 Bg5 Be7 e3 O-O Rc1|2b70f645a6825d381b33d77b11337fc0
 D36|Queen's Gambit Declined: Exchange Variation, Reshevsky Variation|d4 Nf6 c4 e6 Nc3 d5 cxd5 exd5 Bg5 c6 Qc2|f0c0e7b472112c75583861245b26710d
+E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation|d4 Nf6 c4 e6 Nc3 Bb4 Qc2 Nc6 Nf3 O-O e3|9abd16acc17594e87c7ace4e7d720fc0
+E33|Nimzo-Indian Defense: Classical Variation, Zurich Variation|d4 Nf6 c4 e6 Nc3 Bb4 Qc2 Nc6 Nf3 d6 Bd2|3bbe9e7c5f7feeeaa75bb4e65a355506
 E26|Nimzo-Indian Defense: Sämisch Variation|d4 Nf6 c4 e6 Nc3 Bb4 a3 Bxc3 bxc3 c5 e3|b82df01958759e67b68a244e28f731db
 E20|Nimzo-Indian Defense: Romanishin Variation|d4 Nf6 c4 e6 Nc3 Bb4 Nf3 c5 g3 O-O Bg2|54bd92456d1ee955757a54cf697ba89c
 E43|Nimzo-Indian Defense: St. Petersburg Variation|d4 Nf6 c4 e6 Nc3 Bb4 Nf3 b6 e3 Ne4 Qc2|29af67f1bf8bfa2234dc79e62d24aa64
@@ -2561,6 +2577,7 @@ E81|King's Indian Defense: Sämisch Variation, Bobotsov-Korchnoi-Petrosian Varia
 E73|King's Indian Defense: Averbakh Variation|d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Be2 O-O Bg5|62900f36dc49cc430280b4902628df4d
 E73|King's Indian Defense: Semi-Averbakh System|d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Be2 O-O Be3|d056e2cab48df077632262303a9850ef
 E77|King's Indian Defense: Four Pawns Attack|d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Be2 O-O f4|6caaed84bd96301b5abbde9344dd1d90
+A45|Trompowsky Attack: Edge Variation, Hergert Gambit|d4 Nf6 Bg5 Ne4 Bh4 d5 f3 Nf6 Nc3 Bf5 e4|a16b8446f0aabaf48a3e5ded8bdde48c
 D30|Queen's Gambit Declined: Capablanca Variation|d4 Nf6 Nf3 e6 c4 d5 Bg5 c6 Nbd2 Nbd7 e3|ad507549a2c7b4f716e8710f14701d22
 E14|Queen's Indian Defense, with e3|d4 Nf6 Nf3 e6 e3 b6 Bd3 Bb7 O-O c5 c4|87d1c53d379c70b92042a107f0f4a65c
 A47|Marienbad System: Berg Variation|d4 Nf6 Nf3 b6 g3 Bb7 Bg2 c5 c4 cxd4 Qxd4|c9223bf571e625df1c400e8d9fa3ad12
@@ -2676,7 +2693,7 @@ C13|French Defense: Alekhine-Chatard Attack, Teichmann Variation|e4 e6 d4 d5 Nc3
 C13|French Defense: Alekhine-Chatard Attack, Breyer Variation|e4 e6 d4 d5 Nc3 Nf6 Bg5 Be7 e5 Nfd7 h4 c5|f2704485b3d3931a9978533260f8516a
 C13|French Defense: Alekhine-Chatard Attack, Maróczy Variation|e4 e6 d4 d5 Nc3 Nf6 Bg5 Be7 e5 Nfd7 h4 a6|483ea3f6c3168f4364837c47d34eef8b
 C13|French Defense: Classical Variation, Frankfurt Variation|e4 e6 d4 d5 Nc3 Nf6 Bg5 Be7 e5 Ng8 Be3 b6|5e1b039ce54fda00dc3afc2aefc7bbee
-C11|French Defense: Classical Variation, Burn Variation, Morozevich Line|e4 e6 d4 d5 Nc3 Nf6 Bg5 dxe4 Nxe4 Be7 Bxf6 gxf6|ffcc46ba5174a80bc409004e1e584c81
+C13|French Defense: Classical Variation, Burn Variation, Morozevich Line|e4 e6 d4 d5 Nc3 Nf6 Bg5 dxe4 Nxe4 Be7 Bxf6 gxf6|ffcc46ba5174a80bc409004e1e584c81
 C00|French Defense: St. George Defense, Traditional Line|e4 e6 d4 a6 Nf3 b5 Bd3 c5 c3 Bb7 O-O Nf6|86b91d538d18302f8c861e920e4a440c
 B08|Pirc Defense: Classical Variation, Quiet System, Chigorin Line|e4 d6 d4 Nf6 Nc3 g6 Nf3 Bg7 Be2 O-O O-O Nc6|291f855b946d3584b617b286afea900c
 B08|Pirc Defense: Classical Variation, Quiet System, Czech Defense|e4 d6 d4 Nf6 Nc3 g6 Nf3 Bg7 Be2 O-O O-O c6|5e3147b4ee9430a63ebf8632e9fc68ba
@@ -2743,6 +2760,7 @@ D46|Semi-Slav Defense: Romih Variation|d4 d5 c4 c6 Nc3 Nf6 e3 e6 Nf3 Nbd7 Bd3 Bb
 D26|Queen's Gambit Accepted: Classical Defense, Steinitz Variation, Development Variation|d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O Nc6|33700a2705b143425564197baac5084a
 D27|Queen's Gambit Accepted: Classical Defense, Main Line|d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O a6|1bdc7d6dd4038999f4608a8747c43c4b
 D26|Queen's Gambit Accepted: Classical Defense, Steinitz Variation, Exchange Variation|d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O cxd4|49b1e84f9a848a58b161e788dbc847b7
+D26|Queen's Gambit Accepted: Normal Variation, .. a6 Sideline|d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 a6 Nc3 b5|8cdb1386a048188818b696a0a5b64d5b
 D26|Queen's Gambit Accepted: Normal Variation, Traditional System|d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 Be7 O-O O-O|ada06d2e22b16cdbb3c41734fef9492b
 D26|Queen's Gambit Accepted: Normal Variation, Traditional System|d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 Be7 O-O a6|0ad46189cc9606e1f9e77ac91f50f4de
 D45|Semi-Slav Defense: Stonewall Defense|d4 d5 Nf3 Nf6 c4 c6 Nc3 e6 e3 Ne4 Bd3 f5|6a1bf78d5560a23665460531c11fafad
@@ -2770,6 +2788,7 @@ E16|Queen's Indian Defense: Yates Variation|d4 Nf6 c4 e6 Nf3 Bb4 Bd2 a5 g3 b6 Bg
 E07|Catalan Opening: Closed|d4 Nf6 c4 e6 g3 d5 Bg2 Be7 Nf3 O-O O-O Nbd7|fa2a8bb2a22120be685c2fa3e4cd0631
 E04|Catalan Opening: Open Defense, Modern Sharp Variation|d4 Nf6 c4 e6 g3 d5 Bg2 dxc4 Nf3 Nc6 Qa4 Bb4|85b74d88fa42b224be5c7eb7b5d59574
 E11|Bogo-Indian Defense: Retreat Variation|d4 Nf6 c4 e6 g3 Bb4 Bd2 Be7 Bg2 d5 Nf3 O-O|c9d415fe1825f49d60bef0e4d2a35846
+D35|Queen's Gambit Declined: Exchange Variation, Positional Variation|d4 Nf6 c4 e6 Nc3 d5 cxd5 exd5 Bg5 c6 e3 Be7|f8ef86712677fd01392627a27285b626
 E31|Nimzo-Indian Defense: Leningrad Variation, Benoni Defense|d4 Nf6 c4 e6 Nc3 Bb4 Bg5 h6 Bh4 c5 d5 d6|5d4d178e00bf302e8bed74a61be2d3c1
 E30|Nimzo-Indian Defense: Leningrad Variation, Averbakh Gambit|d4 Nf6 c4 e6 Nc3 Bb4 Bg5 h6 Bh4 c5 d5 b5|3f9a409c60589d98d13dd93241615c1f
 E32|Nimzo-Indian Defense: Classical Variation, Vitolins-Adorjan Gambit|d4 Nf6 c4 e6 Nc3 Bb4 Qc2 O-O a3 Bxc3 Qxc3 b5|68778be3a5952a1acdfe7fa0e157178e
@@ -2782,6 +2801,7 @@ E26|Nimzo-Indian Defense: Sämisch Variation, O'Kelly Variation|d4 Nf6 c4 e6 Nc3
 E53|Nimzo-Indian Defense: Normal Variation, Gligoric System|d4 Nf6 c4 e6 Nc3 Bb4 e3 O-O Bd3 d5 Nf3 c5|2de217e7a010b432ebf891ad6082330b
 E52|Nimzo-Indian Defense: Normal Variation, Schlechter Defense|d4 Nf6 c4 e6 Nc3 Bb4 e3 O-O Bd3 d5 Nf3 b6|49e072cd1aa0784dee8bd22969cceb60
 E46|Nimzo-Indian Defense: Simagin Variation|d4 Nf6 c4 e6 Nc3 Bb4 e3 O-O Ne2 d5 a3 Bd6|4afde56f983e2157155583e5eb94e421
+E51|Nimzo-Indian Defense: Normal Variation, Ragozin Variation|d4 Nf6 c4 e6 Nc3 Bb4 e3 O-O Nf3 d5 Bd2 Nc6|aa5bf76712770e5cbbb14181860ca636
 E43|Nimzo-Indian Defense: St. Petersburg Variation|d4 Nf6 c4 e6 Nc3 Bb4 e3 b6 Bd3 Bb7 Nf3 O-O|e3e2e36db4e7f438ab515ebae15a2978
 E43|Nimzo-Indian Defense: St. Petersburg Variation, with Ne4|d4 Nf6 c4 e6 Nc3 Bb4 e3 b6 Bd3 Bb7 Nf3 Ne4|a910a67c86e822326cae30a56a3958a0
 E44|Nimzo-Indian Defense: St. Petersburg Variation, Romanishin-Psakhis Variation|d4 Nf6 c4 e6 Nc3 Bb4 e3 b6 Ne2 c5 a3 Ba5|114477372fefa90debf63ea5741a2150
@@ -2908,6 +2928,7 @@ B22|Sicilian Defense: Delayed Alapin Variation|e4 c5 Nf3 e6 c3 d5 exd5 exd5 Bb5 
 B49|Sicilian Defense: Taimanov Variation, Bastrikov Variation|e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nc6 Nc3 Qc7 Be3 a6 Be2|086fd5bbb044e0501091be35c9b77d80
 B45|Sicilian Defense: Four Knights Variation, American Attack|e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nc6 Nc3 Nf6 Ndb5 Bb4 Nd6|c51989ec58a9b4fa7a433d2202074bd8
 B43|Sicilian Defense: Kan Variation, Wing Attack, Spraggett Attack|e4 c5 Nf3 e6 d4 cxd4 Nxd4 a6 Nc3 b5 Bd3 Qb6 Nf3|6e034fe9f1090d4b6127b90d773cf5da
+B43|Sicilian Defense: Kan Variation, Knight Variation|e4 c5 Nf3 e6 d4 cxd4 Nxd4 a6 Nc3 b5 g3 Bb7 Bg2|7bd1c4848cc5eaf0c1df023da5b4d61b
 B62|Sicilian Defense: Richter-Rauzer Variation|e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Bg5 e6 Qd3|52e829bde3b58e491ed682db75b5e714
 B62|Sicilian Defense: Richter-Rauzer Variation, Vitolins Variation|e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Bg5 e6 Bb5|5bcad4cd73134331550aa38e395647ad
 B62|Sicilian Defense: Richter-Rauzer Variation, Exchange Variation|e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Bg5 e6 Nxc6|c96acfd5f9376c65c0d68d52cf24b5a0
@@ -2928,6 +2949,7 @@ B04|Alekhine Defense: Modern Variation, Keres Variation|e4 Nf6 e5 Nd5 d4 d6 Nf3 
 B02|Alekhine Defense: Hunt Variation, Matsukevich Gambit|e4 Nf6 e5 Nd5 c4 Nb6 c5 Nd5 Nc3 Nxc3 dxc3 d6 Bg5|662b76d6e64d4275e4dfb51de1e4d9a9
 A93|Dutch Defense: Stonewall Variation, Botvinnik Variation|d4 f5 c4 Nf6 g3 e6 Bg2 Be7 Nf3 O-O O-O d5 b3|aaa5390ea9d4d677b73d5f057d704af8
 A92|Dutch Defense: Stonewall Variation|d4 f5 c4 Nf6 g3 e6 Bg2 Be7 Nf3 O-O O-O d5 Nc3|6f463a381f0fc08de812df0e49a25ae8
+D35|Queen's Gambit Declined: Exchange Variation|d4 d5 c4 e6 Nf3 Nf6 Nc3 Nc6 cxd5 exd5 Bg5 Be7 e3|70ec66095d50039ec3d3644733ddc571
 D33|Tarrasch Defense: Swedish Variation, Central Break|d4 d5 c4 e6 Nc3 c5 cxd5 exd5 Nf3 Nc6 g3 c4 e4|234db8468aeaf870d174dfe1ac8794e9
 D51|Queen's Gambit Declined: Rochlin Variation|d4 d5 c4 e6 Nc3 Nf6 Bg5 Nbd7 Nf3 c6 Rc1 Qa5 Bd2|112c083351a9e0b19ef2c071727614e6
 D52|Queen's Gambit Declined: Cambridge Springs Defense, Capablanca Variation|d4 d5 c4 e6 Nc3 Nf6 Bg5 Nbd7 e3 c6 Nf3 Qa5 Bxf6|d72d185b964d8d032e5af1bea1fefe1f
@@ -2952,7 +2974,6 @@ D45|Semi-Slav Defense: Stoltz Variation|d4 d5 Nf3 Nf6 c4 c6 e3 e6 Nc3 Nbd7 Qc2 B
 D05|Rubinstein Opening: Semi-Slav Defense|d4 d5 Nf3 Nf6 e3 e6 Bd3 Bd6 O-O O-O b3 Nbd7 Bb2|5dc79e3b713e9ca062a3e668dad6c915
 D00|Blackmar-Diemer Gambit Accepted: Bogoljubow Defense, Mad Dog Attack|d4 d5 e4 dxe4 Nc3 Nf6 f3 exf3 Nxf3 g6 Bc4 Bg7 h4|2013dcb673c65f45a7ef8ab70d8ab8c9
 D00|Blackmar-Diemer Gambit Accepted: Bogoljubow Defense, Nimzowitsch Attack|d4 d5 e4 dxe4 Nc3 Nf6 f3 exf3 Nxf3 g6 Bc4 Bg7 Ne5|ef762aaa1f75cedefb9b16e4bdf1008b
-A45|Trompowsky Attack: Edge Variation, Hergert Gambit|d4 Nf6 Bg5 Ne4 Bh4 c6 Nd2 Qa5 c3 Nxd2 Qxd2 d5 e4|c80feed14eb8f13df8df4a5c2813fb12
 D41|Queen's Gambit Declined: Semi-Tarrasch Defense|d4 Nf6 c4 e6 Nf3 d5 Nc3 c5 cxd5 Nxd5 g3 Nc6 Bg2|cf23c770d1d3b0fed3ca7ece8c90c762
 D42|Queen's Gambit Declined: Semi-Tarrasch Defense, Main Line|d4 Nf6 c4 e6 Nf3 d5 Nc3 c5 cxd5 Nxd5 e3 Nc6 Bd3|f578536f3692f259b520cf5d55190e6c
 D41|Queen's Gambit Declined: Semi-Tarrasch Defense, Exchange Variation|d4 Nf6 c4 e6 Nf3 d5 Nc3 c5 cxd5 Nxd5 e4 Nxc3 bxc3|69fa8b78378e921d099b5b44f147b89a
@@ -2970,6 +2991,7 @@ E12|Queen's Indian Defense: Kasparov-Petrosian Variation, Rashkovsky Attack|d4 N
 E12|Queen's Indian Defense: Kasparov-Petrosian Variation, Petrosian Attack|d4 Nf6 c4 e6 Nf3 b6 a3 Bb7 Nc3 d5 cxd5 Nxd5 e3|1665d23bbe682514c76f971ad9dc850d
 E15|Queen's Indian Defense: Fianchetto Variation, Rubinstein Variation|d4 Nf6 c4 e6 Nf3 b6 g3 Bb7 Bg2 c5 d5 exd5 Nh4|1e50a9e8423adfa1f71bbc480f1e340d
 E15|Queen's Indian Defense: Buerger Variation|d4 Nf6 c4 e6 Nf3 b6 g3 Bb7 Bg2 c5 d5 exd5 Ng5|fec2d3c830fdd0847a226a99266704bb
+E16|Queen's Indian Defense: Capablanca Variation|d4 Nf6 c4 e6 Nf3 b6 g3 Bb7 Bg2 Bb4 Nbd2 O-O O-O|9d705102ac1e98e65a2a8f7221e4a2a2
 E17|Queen's Indian Defense: Euwe Variation|d4 Nf6 c4 e6 Nf3 b6 g3 Bb7 Bg2 Be7 O-O O-O b3|383edfb79382e227ad50763a1fc45764
 E17|Queen's Indian Defense: Fianchetto Variation, Kramnik Variation|d4 Nf6 c4 e6 Nf3 b6 g3 Bb7 Bg2 Be7 O-O O-O Re1|b378ac311eba2a79fbb0dbf19b134fdd
 E18|Queen's Indian Defense: Classical Variation, Traditional Variation|d4 Nf6 c4 e6 Nf3 b6 g3 Bb7 Bg2 Be7 O-O O-O Nc3|09a9494850a4bd1de392cbd715b3f804
@@ -2984,6 +3006,7 @@ E37|Nimzo-Indian Defense: Classical Variation, Noa Variation|d4 Nf6 c4 e6 Nc3 Bb
 E25|Nimzo-Indian Defense: Sämisch Variation|d4 Nf6 c4 e6 Nc3 Bb4 f3 d5 a3 Bxc3 bxc3 c5 cxd5|d3867bd38f3f28397a22a724642ae035
 E49|Nimzo-Indian Defense: Normal Variation, Botvinnik System|d4 Nf6 c4 e6 Nc3 Bb4 e3 O-O Bd3 d5 a3 Bxc3 bxc3|d7cda134ef051c9cb6184ee64111667f
 E48|Nimzo-Indian Defense: Ragozin Defense|d4 Nf6 c4 e6 Nc3 Bb4 e3 O-O Bd3 d5 Nf3 Nc6 O-O|19dbc0bbfa3fefb023aeca4688bdec9e
+E51|Nimzo-Indian Defense: Normal Variation, Ragozin Variation|d4 Nf6 c4 e6 Nc3 Bb4 e3 O-O Nf3 d5 Bd2 Nc6 a3|2e6ef76135a2c7fb3b51e316aea6208f
 E42|Nimzo-Indian Defense: Rubinstein System, Rubinstein Variation, Main Line|d4 Nf6 c4 e6 Nc3 Bb4 e3 c5 Ne2 cxd4 exd4 O-O a3|4559bead752916a77dbf3a2ecb5916c7
 E42|Nimzo-Indian Defense: Rubinstein System, Rubinstein Variation, Sherbakov Attack|d4 Nf6 c4 e6 Nc3 Bb4 e3 c5 Ne2 cxd4 exd4 O-O c5|46d08c09dd26e626526a32fd04a7364f
 E43|Nimzo-Indian Defense: St. Petersburg Variation|d4 Nf6 c4 e6 Nc3 Bb4 e3 b6 Bd3 Bb7 Nf3 O-O O-O|89efb5e5e84082baf2bbcd5e51232476
@@ -3008,6 +3031,7 @@ E74|King's Indian Defense: Averbakh Variation, Benoni Defense, Advance Variation
 E74|King's Indian Defense: Averbakh Variation, Benoni Defense, Exchange Variation|d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Be2 O-O Bg5 c5 dxc5|1f3d79b3c046ac8f223f32fbe0e5cf87
 E76|King's Indian Defense: Four Pawns Attack, Dynamic Attack|d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 f4 O-O Nf3 c5 d5|89fe46fe7014ddef6a79019dbb9cbf29
 E78|King's Indian Defense: Four Pawns Attack, Fluid Attack|d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 f4 O-O Nf3 c5 Be2|6a629883a34faf5ead299555e9a9333d
+A45|Trompowsky Attack: Edge Variation, Hergert Gambit|d4 Nf6 Bg5 Ne4 Bh4 c6 Nd2 Qa5 c3 Nxd2 Qxd2 d5 e4|c80feed14eb8f13df8df4a5c2813fb12
 E14|Queen's Indian Defense, with e3|d4 Nf6 Nf3 e6 e3 b6 Bd3 Bb7 O-O Be7 c4 O-O Nc3|3e0e32aefb66a69ef02e34b62e56f555
 A29|English Opening: King's English Variation, Four Knights Variation, Fianchetto Line, with .. d6|c4 e5 Nc3 Nf6 Nf3 Nc6 g3 Bc5 d3 d6 Bg2 O-O O-O|5ea38155f3fc3899095a8340a930dd53
 A28|English Opening: King's English Variation, Four Knights Variation, Quiet Line|c4 e5 Nc3 Nf6 Nf3 Nc6 e3 Bb4 Qc2 O-O Nd5 Re8 Qf5|f6404a33ce9982debe9a567c3090e098
@@ -3073,8 +3097,9 @@ C18|French Defense: Winawer Variation, Poisoned Pawn Variation|e4 e6 d4 d5 Nc3 B
 C18|French Defense: Winawer Variation, Eingorn Variation|e4 e6 d4 d5 Nc3 Bb4 e5 c5 a3 Bxc3 bxc3 Ne7 Qg4 Kf8|e918dc06d92fc20ddbc7b879949667db
 C12|French Defense: McCutcheon Variation, Bogoljubow Variation|e4 e6 d4 d5 Nc3 Nf6 Bg5 Bb4 exd5 Qxd5 Bxf6 gxf6 Qd2 Qa5|f253ce163a44029d0d88c642d3a2ca85
 C13|French Defense: Alekhine-Chatard Attack, Albin-Chatard Gambit|e4 e6 d4 d5 Nc3 Nf6 Bg5 Be7 e5 Nfd7 h4 Bxg5 hxg5 Qxg5|a02c513873670d5a31f83baca0d8672f
-C11|French Defense: Classical Variation, Burn Variation, Main Line|e4 e6 d4 d5 Nc3 Nf6 Bg5 dxe4 Nxe4 Be7 Bxf6 Bxf6 Nf3 O-O|863cf5853147a5d450973206bda19543
+C13|French Defense: Classical Variation, Burn Variation, Main Line|e4 e6 d4 d5 Nc3 Nf6 Bg5 dxe4 Nxe4 Be7 Bxf6 Bxf6 Nf3 O-O|863cf5853147a5d450973206bda19543
 B07|Lion Defense: Anti-Philidor, Lion's Cave, Lion Claw Gambit|e4 d6 d4 Nf6 Nc3 Nbd7 f4 e5 Nf3 exd4 Qxd4 c6 Bc4 d5|b4d1689426b0519c2997bb63f26d09cb
+B21|Sicilian Defense: McDonnell Attack|e4 c5 f4 Nc6 Nf3 g6 Bb5 Bg7 Bxc6 bxc6 O-O d6 d3 Nf6|d88781cc2b1e0eef5b5f0ca132d26c58
 B21|Sicilian Defense: Smith-Morra Gambit Accepted, Classical Formation|e4 c5 d4 cxd4 c3 dxc3 Nxc3 Nc6 Nf3 d6 Bc4 a6 O-O Nf6|5ec569a307126051f2835c55b9676ebc
 B21|Sicilian Defense: Smith-Morra Gambit Accepted, Chicago Defense|e4 c5 d4 cxd4 c3 dxc3 Nxc3 d6 Nf3 e6 Bc4 Nf6 O-O a6|43c7bafacfe5e21e3d6e2f58274a71f4
 B20|Sicilian Defense: Wing Gambit, Romanian Defense|e4 c5 b4 cxb4 a3 d5 exd5 Qxd5 Nf3 e5 Bb2 Nc6 c4 Qe6|ef65eb4a510286f3e50b440a25cc4f22
@@ -3138,11 +3163,14 @@ D05|Rubinstein Opening: Semi-Slav Defense|d4 d5 Nf3 Nf6 e3 e6 Bd3 Bd6 O-O O-O b3
 D00|Blackmar-Diemer Gambit Accepted: Gunderam Defense, Stader Variation|d4 d5 e4 dxe4 Nc3 Nf6 f3 exf3 Nxf3 Bf5 Ne5 e6 g4 Be4|71a02ea6861c9263836122ca1af95f1c
 D32|Queen's Gambit Declined: Tarrasch Defense|d4 Nf6 c4 e6 Nf3 d5 e3 c5 cxd5 exd5 Nc3 a6 Be2 Nc6|c16641962677b6afceec9c5289e03fb9
 E14|Queen's Indian Defense, with e3|d4 Nf6 c4 e6 Nf3 d5 e3 b6 Nc3 Bd6 Bd3 O-O O-O Bb7|9c00ebfbecbcc120c2744861a28353db
+D35|Queen's Gambit Declined: Exchange Variation, Positional Variation|d4 Nf6 c4 e6 Nf3 d5 Nc3 Nbd7 cxd5 exd5 Bg5 c6 e3 Be7|966ef69640e65d9cbe96ed5efb3c0584
 D37|Queen's Gambit Declined: Harrwitz Attack, Main Line|d4 Nf6 c4 e6 Nf3 d5 Nc3 Be7 Bf4 O-O e3 c5 dxc5 Bxc5|1b0fdabf031efd6f8b64e923285603bc
 D60|Queen's Gambit Declined: Orthodox Defense, Botvinnik Variation|d4 Nf6 c4 e6 Nf3 d5 Nc3 Be7 Bg5 O-O e3 Nbd7 Bd3 c6|bd01576141c0299652b5323e51d0468c
 D63|Queen's Gambit Declined: Orthodox Defense, Main Line|d4 Nf6 c4 e6 Nf3 d5 Nc3 Be7 Bg5 O-O e3 Nbd7 Rc1 c6|263d09b3e11657378b99d4c390f19667
 D63|Queen's Gambit Declined: Orthodox Defense, Henneberger Variation|d4 Nf6 c4 e6 Nf3 d5 Nc3 Be7 Bg5 O-O e3 Nbd7 Rc1 a6|1e506ee92c42c871f4b93fe403af0f24
 D58|Queen's Gambit Declined: Tartakower Defense|d4 Nf6 c4 e6 Nf3 d5 Nc3 Be7 Bg5 h6 Bh4 O-O e3 b6|7af66828f4d683e624b0604cc517b908
+E16|Queen's Indian Defense: Capablanca Variation|d4 Nf6 c4 e6 Nf3 b6 g3 Bb7 Bg2 Bb4 Nbd2 O-O O-O d5|ccdc623fafeee3909817bf15aff79080
+E16|Queen's Indian Defense: Capablanca Variation|d4 Nf6 c4 e6 Nf3 b6 g3 Bb7 Bg2 Bb4 Nbd2 O-O O-O a5|e6b5bec052205648363fa2b9032bf517
 E18|Queen's Indian Defense: Classical Variation, Traditional Variation, Nimzowitsch Line|d4 Nf6 c4 e6 Nf3 b6 g3 Bb7 Bg2 Be7 O-O O-O Nc3 d5|0773f7da197293bd4622f420652624c0
 E18|Queen's Indian Defense: Classical Variation, Tiviakov Defense|d4 Nf6 c4 e6 Nf3 b6 g3 Bb7 Bg2 Be7 O-O O-O Nc3 Na6|bab2ecab3b8bf6f17cb1db86ac640e4b
 E12|Queen's Indian Defense: Kasparov Variation, Botvinnik Attack|d4 Nf6 c4 e6 Nf3 b6 Nc3 Bb7 Bg5 h6 Bh4 g5 Bg3 Nh5|1fa21068b09b23096b2eb67d8be2f8f3
@@ -3161,8 +3189,8 @@ E41|Nimzo-Indian Defense: Rubinstein System, Hübner Variation|d4 Nf6 c4 e6 Nc3 
 E52|Nimzo-Indian Defense: Normal Variation, Schlechter Defense|d4 Nf6 c4 e6 Nc3 Bb4 e3 b6 Bd3 Bb7 Nf3 O-O O-O d5|46f4269647df030caf7c29aabd2701e2
 E43|Nimzo-Indian Defense: St. Petersburg Variation|d4 Nf6 c4 e6 Nc3 Bb4 e3 b6 Bd3 Bb7 Nf3 O-O O-O c5|3d41bbf598b5321a4763440b98018b17
 E43|Nimzo-Indian Defense: St. Petersburg Variation|d4 Nf6 c4 e6 Nc3 Bb4 e3 Ne4 Qc2 f5 Nf3 b6 Bd3 Bb7|23ee41d5b1583bc998dc01503d1d8a30
-E94|King's Indian Defense: Orthodox Variation, Positional Defense|d4 Nf6 c4 d6 Nc3 Nbd7 e4 e5 Nf3 g6 Be2 Bg7 O-O O-O|cdae8b6bf2f710e00151c451ae16c487
 A65|Benoni Defense: King's Pawn Line|d4 Nf6 c4 c5 d5 e6 Nc3 exd5 cxd5 d6 e4 g6 f3 Bg7|5c58d30cb0e07b10a6a009f8d00fbbaf
+E94|King's Indian Defense: Orthodox Variation, Positional Defense|d4 Nf6 c4 d6 Nc3 Nbd7 e4 e5 Nf3 g6 Be2 Bg7 O-O O-O|cdae8b6bf2f710e00151c451ae16c487
 D76|Neo-Grünfeld Defense: Delayed Exchange Variation|d4 Nf6 c4 g6 Nf3 Bg7 g3 O-O Bg2 d5 cxd5 Nxd5 O-O Nb6|775d9cfd0d039921aa4207e9ae95a94a
 E62|King's Indian Defense: Fianchetto Variation, Uhlmann-Szabo System|d4 Nf6 c4 g6 Nf3 Bg7 g3 O-O Bg2 d6 O-O Nc6 Nc3 e5|686265efbb2cd0e0fbca2fc63ce798d3
 E63|King's Indian Defense: Fianchetto Variation, Panno Variation|d4 Nf6 c4 g6 Nf3 Bg7 g3 O-O Bg2 d6 O-O Nc6 Nc3 a6|0e6d40a9a6ecfc231832ff665024fa88
@@ -3275,6 +3303,7 @@ D19|Slav Defense: Czech Variation, Dutch Variation|d4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4 
 D17|Slav Defense: Czech Variation, Wiesbaden Variation, Sharp Line|d4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4 a4 Bf5 Ne5 e6 f3 Bb4 e4|17a7a8453f450955b3bf53741b710997
 D46|Semi-Slav Defense: Chigorin Defense|d4 d5 c4 c6 Nc3 Nf6 e3 e6 Nf3 Nbd7 Qc2 b6 b3 Bb7 Bd3|85889e782a57500c342040ee8fb12321
 D46|Semi-Slav Defense: Chigorin Defense|d4 d5 c4 c6 Nc3 Nf6 e3 e6 Nf3 Nbd7 b3 Bd6 Bb2 O-O Bd3|6b94c014f387f9eab924441c2f46335e
+D26|Queen's Gambit Accepted: Normal Variation, .. a6 Sideline|d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 a6 Nc3 b5 Bb3 Bb7 O-O|6d44fa42abad6ad89b8587966be48c03
 D45|Semi-Slav Defense: Stoltz Variation|d4 d5 Nf3 Nf6 c4 c6 e3 e6 Nc3 Nbd7 Qc2 Bd6 b3 O-O Bb2|a20a287447bd8fdb35b3a959577d226a
 D05|Rubinstein Opening: Semi-Slav Defense|d4 d5 Nf3 Nf6 e3 e6 Bd3 Bd6 O-O O-O b3 Nbd7 Bb2 c6 Nbd2|44b6c68867f7234d00d7a950e596cda2
 D00|Blackmar-Diemer Gambit: von Popiel Gambit, Zilbermints Variation|d4 d5 e4 dxe4 Nc3 Nf6 Bg5 Bf5 Bxf6 exf6 g4 Bg6 Qe2 Bb4 Qb5|a08c3caf739619487d7b460ee4ceabd4
@@ -3286,6 +3315,7 @@ D00|Blackmar-Diemer Gambit Accepted: Bogoljubow Defense, Studier Attack|d4 d5 e4
 E09|Catalan Opening: Closed, Main Line|d4 Nf6 c4 e6 Nf3 d5 g3 Be7 Bg2 O-O O-O Nbd7 Qc2 c6 Nbd2|6c4382c2af25261fcf3aa44e798f7653
 E14|Queen's Indian Defense, with e3|d4 Nf6 c4 e6 Nf3 d5 e3 Be7 b3 O-O Bb2 b6 Nbd2 Bb7 Bd3|f078a77c35d43864e1de3a30b08a35f1
 D41|Queen's Gambit Declined: Semi-Tarrasch Defense, Endgame Variation|d4 Nf6 c4 e6 Nf3 d5 Nc3 c5 cxd5 cxd4 Qxd4 exd5 e4 dxe4 Qxd8|3e601e4e8f7c9f92c3984edc22c40ae7
+D36|Queen's Gambit Declined: Exchange Variation, Reshevsky Variation|d4 Nf6 c4 e6 Nf3 d5 Nc3 Nbd7 cxd5 exd5 Bg5 c6 e3 Be7 Qc2|681aaf846baaf3bf337ce44c0cf91d34
 D62|Queen's Gambit Declined: Orthodox Defense, Rubinstein Variation, Flohr Line|d4 Nf6 c4 e6 Nf3 d5 Nc3 Be7 Bg5 O-O e3 Nbd7 Qc2 c5 cxd5|6f4272eb8ba85bd1bdb076a825276e98
 D64|Queen's Gambit Declined: Orthodox Defense, Rubinstein Attack|d4 Nf6 c4 e6 Nf3 d5 Nc3 Be7 Bg5 O-O e3 Nbd7 Rc1 c6 Qc2|30c13c93663d6da372821bd41a087c19
 D63|Queen's Gambit Declined: Orthodox Defense, Henneberger Variation|d4 Nf6 c4 e6 Nf3 d5 Nc3 Be7 Bg5 O-O e3 Nbd7 Rc1 a6 c5|cdb794c88e15a94d2addaff2058b8f00
@@ -3293,6 +3323,7 @@ D63|Queen's Gambit Declined: Orthodox Defense, Swiss, Carlsbad Variation|d4 Nf6 
 A71|Benoni Defense: Classical Variation, Averbakh-Grivas Attack|d4 Nf6 c4 e6 Nf3 c5 d5 exd5 cxd5 d6 Nc3 g6 e4 Bg7 Bg5|6622e1930fb6c09a45689a48aba3b99d
 A70|Benoni Defense: Classical Variation, New York Variation|d4 Nf6 c4 e6 Nf3 c5 d5 exd5 cxd5 d6 Nc3 g6 e4 Bg7 h3|5ffbfab1b4afe1e4a8446612e73ccb47
 A70|Benoni Defense: Classical Variation, Traditional Variation|d4 Nf6 c4 e6 Nf3 c5 d5 exd5 cxd5 d6 Nc3 g6 e4 Bg7 Be2|3183d92068fe94124ea15f0558fbf361
+E16|Queen's Indian Defense: Riumin Variation|d4 Nf6 c4 e6 Nf3 b6 g3 Bb7 Bg2 Bb4 Bd2 Be7 O-O O-O Nc3|e25d62f3d7a2385c0e7231ccf17950e6
 E17|Queen's Indian Defense: Classical Variation, Polugaevsky Gambit|d4 Nf6 c4 e6 Nf3 b6 g3 Bb7 Bg2 Be7 O-O O-O d5 exd5 Nh4|4f4f43412146957cf3e74fa15b0f2efc
 E17|Queen's Indian Defense: Classical Variation, Taimanov Gambit|d4 Nf6 c4 e6 Nf3 b6 g3 Bb7 Bg2 Be7 O-O O-O d5 exd5 Nd4|67da92399b8867a1a4b19b7e3d47e83c
 E08|Catalan Opening: Closed|d4 Nf6 c4 e6 g3 d5 Bg2 Be7 Nf3 O-O O-O Nbd7 Qc2 c6 b3|c6d684a9667fcb99f7b5a378680bdbdf
@@ -3391,10 +3422,12 @@ D48|Semi-Slav Defense: Meran Variation|d4 d5 c4 c6 Nc3 Nf6 e3 e6 Nf3 Nbd7 Bd3 dx
 D47|Semi-Slav Defense: Meran Variation, Wade Variation|d4 d5 c4 c6 Nc3 Nf6 e3 e6 Nf3 Nbd7 Bd3 dxc4 Bxc4 b5 Bd3 Bb7|a27de9882f2fb21895ad277ce6225bb1
 D27|Queen's Gambit Accepted: Classical Defense, Rubinstein Variation|d4 d5 c4 dxc4 Nf3 e6 e3 Nf6 Bxc4 Be7 O-O O-O Nc3 a6 a4 c5|e3194ac16d344edc716f449bb3494477
 D29|Queen's Gambit Accepted: Classical Defense, Alekhine System, Main Line|d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O a6 Qe2 b5 Bb3 Bb7|aa1ac7c85c9f308724b0346980ef958c
+D27|Queen's Gambit Accepted: Classical Defense, Main Line|d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 a6 Nc3 b5 Bb3 Bb7 O-O c5|acb288686fd6bf97467fbca838e40723
 E09|Catalan Opening: Closed Variation, Traditional Variation|d4 Nf6 c4 e6 Nf3 d5 g3 Be7 Bg2 O-O O-O Nbd7 Qc2 c6 Nbd2 b6|21d7e57547ebfdd2ac51e5cfdeee3593
 E06|Catalan Opening: Closed|d4 Nf6 c4 e6 Nf3 d5 g3 Bb4 Bd2 Be7 Bg2 O-O O-O c6 Bf4 b6|aac42dc0edc2884ba7afd22f66720169
 D64|Queen's Gambit Declined: Orthodox Defense, Rubinstein Attack|d4 Nf6 c4 e6 Nf3 d5 Nc3 Be7 Bg5 O-O e3 Nbd7 Rc1 c6 Qc2 a6|4e3568426e18aeb56ad514dea31f0bb7
 D63|Queen's Gambit Declined: Orthodox Defense, Henneberger Variation|d4 Nf6 c4 e6 Nf3 d5 Nc3 Be7 Bg5 O-O e3 Nbd7 Rc1 a6 c5 c6|0d21ccffd7f28539c3b136eb9f7be35b
+E16|Queen's Indian Defense: Riumin Variation|d4 Nf6 c4 e6 Nf3 b6 g3 Bb7 Bg2 Bb4 Bd2 Be7 O-O O-O Nc3 d5|188fb2cb34cb76b13384e01e5b0ab872
 E08|Catalan Opening: Closed|d4 Nf6 c4 e6 g3 d5 Bg2 Be7 Nf3 O-O O-O Nbd7 Qc2 c6 b3 b6|a0673a7880497dc5aa924f7f155a4c5a
 A62|Benoni Defense: Fianchetto Variation|d4 Nf6 c4 e6 g3 c5 d5 exd5 cxd5 d6 Nc3 g6 Bg2 Bg7 Nf3 O-O|3769159fd8fef62cdc5ec32879143ea9
 E11|Bogo-Indian Defense: Retreat Variation|d4 Nf6 c4 e6 g3 Bb4 Bd2 Be7 Bg2 d5 Nf3 Nbd7 O-O O-O Qc2 c6|58805afe19d3566e870f19a904222755
@@ -3410,6 +3443,11 @@ A72|Benoni Defense: Classical Variation|d4 Nf6 c4 c5 d5 e6 Nc3 exd5 cxd5 d6 e4 g
 A68|Benoni Defense: Four Pawns Attack|d4 Nf6 c4 c5 d5 e6 Nc3 exd5 cxd5 d6 e4 g6 f4 Bg7 Nf3 O-O|f65f46ebf70d0dd91e2c05d39b862d97
 A56|Grünfeld Defense: Three Knights Variation, Burille Variation, Reversed Tarrasch|d4 Nf6 c4 c5 e3 g6 Nc3 Bg7 Nf3 O-O Be2 cxd4 exd4 d5 O-O Nc6|fee9126db391aa875a602b258b7f185a
 E65|King's Indian Defense: Fianchetto Variation, Yugoslav Variation, Exchange Line|d4 Nf6 c4 g6 Nf3 Bg7 g3 O-O Bg2 d6 O-O c5 Nc3 Nc6 dxc5 dxc5|4e967e91e1ec586a5f46b77202275f58
+D79|Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation|d4 Nf6 c4 g6 Nf3 Bg7 g3 O-O Bg2 c6 O-O d5 cxd5 cxd5 Nc3 Nc6|dffad13d9761c7aad70c7f3cffdcac81
+D79|Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation|d4 Nf6 c4 g6 Nf3 Bg7 g3 O-O Bg2 c6 O-O d5 cxd5 cxd5 Nc3 Ne4|01c4d3734ca7beb5b82bd1e9c93ce96c
+D79|Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation|d4 Nf6 c4 g6 g3 d5 Bg2 Bg7 Nf3 O-O O-O c6 cxd5 cxd5 Ne5 Bf5|04ab7236466c4f684129a182b43e20af
+D79|Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation|d4 Nf6 c4 g6 g3 d5 Bg2 Bg7 Nf3 O-O O-O c6 cxd5 cxd5 Ne5 e6|c7a24ddcb00ea89af860bf2e9a929875
+D79|Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation|d4 Nf6 c4 g6 g3 d5 Bg2 Bg7 Nf3 O-O O-O c6 cxd5 cxd5 Ne5 Ng4|1313e7a265efd3f91ad666817a39f645
 D86|Grünfeld Defense: Exchange Variation, Simagin's Improved Variation|d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 O-O Ne2 Nc6|e64adaadf30dbb282ddcd0e3bfdef178
 D86|Grünfeld Defense: Exchange Variation, Simagin's Lesser Variation|d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 O-O Ne2 b6|15255a7a3b3ca98618b82ae4dc054688
 D86|Grünfeld Defense: Exchange Variation, Larsen Variation|d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 O-O Ne2 Qd7|b77fd83d11ecf1c21cdd820a45b3cf9b
@@ -3479,6 +3517,7 @@ B03|Alekhine Defense: Four Pawns Attack, Ilyin-Zhenevsky Variation|e4 Nf6 e5 Nd5
 A95|Dutch Defense: Stonewall Variation, Chekhover Variation|d4 f5 c4 Nf6 g3 e6 Bg2 Be7 Nf3 O-O O-O d5 Nc3 c6 Qc2 Qe8 Bg5|351c70ab685a15779f001f92cf7d806d
 E08|Catalan Opening: Closed, Zagoryansky Variation|d4 e6 c4 Nf6 Nf3 d5 g3 Be7 Bg2 O-O O-O Nbd7 Qc2 c6 Rd1 b6 a4|71d0daae6a7a7bb48939a9509f6e5128
 D34|Tarrasch Defense: Classical Variation, Carlsbad Variation|d4 d5 c4 e6 Nc3 c5 cxd5 exd5 Nf3 Nc6 g3 Nf6 Bg2 Be7 O-O O-O Bg5|2c9c2e0d19d6266a4101a6c6cec4d167
+D48|Semi-Slav Defense: Meran Variation|d4 d5 c4 e6 Nc3 c6 e3 Nf6 Nf3 a6 Bd3 dxc4 Bxc4 b5 Bd3 c5 a4|f5263f0e62cef481003616625cd8f48a
 D52|Queen's Gambit Declined: Cambridge Springs Defense, Argentine Variation|d4 d5 c4 e6 Nc3 Nf6 Bg5 Nbd7 e3 c6 Nf3 Qa5 Nd2 Bb4 Qc2 O-O Bh4|3c99a563c72d0a10d912c5ae4c03608b
 D66|Queen's Gambit Declined: Orthodox Defense, Bd3 Line|d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 Nbd7 Rc1 c6 Bd3 h6 Bh4|6d411285330c8670482e0acf940234a3
 D44|Semi-Slav Defense: Botvinnik Variation|d4 d5 c4 c6 Nf3 Nf6 Nc3 e6 Bg5 dxc4 e4 b5 e5 h6 Bh4 g5 Nxg5|47d742f0320aa2bbfcf5fc087d1b8736
@@ -3488,6 +3527,8 @@ D46|Semi-Slav Defense: Chigorin Defense|d4 d5 c4 c6 Nc3 Nf6 e3 e6 Nf3 Nbd7 Qc2 B
 D29|Queen's Gambit Accepted: Classical Defense, Alekhine System, Main Line|d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O a6 Qe2 b5 Bb3 Bb7 Nc3|a5a1d5d6bd842a2fe4fcebfd557a3446
 D65|Queen's Gambit Declined: Orthodox Defense, Rubinstein Attack|d4 d5 Nf3 Nf6 c4 e6 Nc3 Be7 Bg5 O-O e3 Nbd7 Rc1 c6 Qc2 a6 cxd5|8dc357caf8032956da13ec3871d185ae
 D00|Blackmar-Diemer Gambit Accepted: Euwe Defense, Zilbermints Gambit|d4 d5 e4 dxe4 Nc3 Nf6 f3 exf3 Nxf3 e6 Bg5 Be7 Bd3 Nc6 O-O Nxd4 Kh1|ba673af06c62f18c32a42c500f973939
+D36|Queen's Gambit Declined: Exchange Variation, Reshevsky Variation|d4 Nf6 c4 e6 Nf3 d5 Nc3 Nbd7 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 O-O Qc2|f7132074ddff0574e6ec450358658d0d
+D36|Queen's Gambit Declined: Exchange Variation, Reshevsky Variation|d4 Nf6 c4 e6 Nf3 d5 Nc3 Nbd7 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 Nf8 Qc2|228205b6089f0f923d10ba39dcee360a
 D63|Queen's Gambit Declined: Orthodox Defense, Henneberger Variation|d4 Nf6 c4 e6 Nf3 d5 Nc3 Be7 Bg5 O-O e3 Nbd7 Rc1 a6 c5 c6 Bd3|1a1e0ee3a44f99c0bc57f619b8d91f78
 D56|Queen's Gambit Declined: Lasker Defense, Teichmann Variation|d4 Nf6 c4 e6 Nf3 d5 Nc3 Be7 Bg5 h6 Bh4 O-O e3 Ne4 Bxe7 Qxe7 Qc2|d629ce99f2fb82cb55a123f87a3521e9
 E19|Queen's Indian Defense: Classical Variation, Traditional Variation, Main Line|d4 Nf6 c4 e6 Nf3 b6 g3 Bb7 Bg2 Be7 O-O O-O Nc3 Ne4 Qc2 Nxc3 Qxc3|c0665bd54fb3d065c775fd27b531b603
@@ -3505,10 +3546,15 @@ E43|Nimzo-Indian Defense: St. Petersburg Variation|d4 Nf6 c4 e6 Nc3 Bb4 Nf3 b6 e
 E58|Nimzo-Indian Defense: Normal Variation, Bernstein Defense, Exchange Line|d4 Nf6 c4 e6 Nc3 Bb4 e3 O-O Bd3 d5 Nf3 c5 O-O Nc6 a3 Bxc3 bxc3|dd8795c90393a26cbdeadf066a710a6b
 E54|Nimzo-Indian Defense: Normal Variation, Gligoric System, Exchange Variation|d4 Nf6 c4 e6 Nc3 Bb4 e3 O-O Bd3 d5 Nf3 c5 O-O dxc4 Bxc4 cxd4 exd4|ba650c3296055892cc7ab80f18f0ad83
 A73|Benoni Defense: Classical Variation, Main Line|d4 Nf6 c4 c5 d5 e6 Nc3 exd5 cxd5 d6 e4 g6 Nf3 Bg7 Be2 O-O O-O|17cb7ca2b80d833e28e4eb84b84063e1
+A68|Benoni Defense: Four Pawns Attack|d4 Nf6 c4 c5 d5 e6 Nc3 exd5 cxd5 d6 e4 g6 f4 Bg7 Nf3 O-O Be2|7bbb4ce4674c3b79222d7a0087806717
 A58|Benko Gambit Accepted: Fianchetto Variation|d4 Nf6 c4 c5 d5 b5 cxb5 a6 bxa6 g6 Nc3 Bxa6 g3 d6 Bg2 Bg7 Nf3|ceff603c7cc81702302c2e2bdc917d65
 A59|Benko Gambit Accepted: Yugoslav|d4 Nf6 c4 c5 d5 b5 cxb5 a6 bxa6 g6 Nc3 Bxa6 e4 Bxf1 Kxf1 d6 Nge2|703cac42c17fe9c5448fdac2fc1a7f70
 A59|Benko Gambit|d4 Nf6 c4 c5 d5 b5 cxb5 a6 bxa6 g6 Nc3 Bxa6 e4 Bxf1 Kxf1 d6 g3|242819e2775129f082346cd3566194ce
 E69|King's Indian Defense: Fianchetto Variation, Classical Main Line|d4 Nf6 c4 g6 Nf3 Bg7 g3 O-O Bg2 d6 O-O Nbd7 Nc3 e5 e4 c6 h3|8237eb24e42b983019d6a8b6d313e16b
+D79|Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation|d4 Nf6 c4 g6 Nf3 Bg7 g3 O-O Bg2 c6 O-O d5 cxd5 cxd5 Nc3 Nc6 Bf4|9915f16b79cd86d8d22313d872453323
+D79|Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation|d4 Nf6 c4 g6 Nf3 Bg7 g3 O-O Bg2 c6 O-O d5 cxd5 cxd5 Ne5 Nc6 Nc3|30752149a25b7dd6ae29e9d033299d18
+D79|Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation|d4 Nf6 c4 g6 g3 d5 Bg2 Bg7 Nf3 O-O O-O c6 cxd5 cxd5 Ne5 Bf5 Nc3|6c2a197c032da3a069459effdcf6741f
+D79|Neo-Grünfeld Defense: Ultra-Delayed Exchange Variation|d4 Nf6 c4 g6 g3 d5 Bg2 Bg7 Nf3 O-O O-O c6 cxd5 cxd5 Ne5 e6 Nc3|f850f55cc1188eeba67d6886d099b7ba
 A65|Benoni Defense: King's Pawn Line|d4 Nf6 c4 g6 f3 c5 d5 d6 e4 Bg7 Nc3 e6 Be3 O-O Qd2 exd5 cxd5|ce627434b7c7b204b86b457bba673392
 D99|Grünfeld Defense: Russian Variation, Smyslov Variation|d4 Nf6 c4 g6 Nc3 d5 Nf3 Bg7 Qb3 dxc4 Qxc4 O-O e4 Bg4 Be3 Nfd7 Qb3|e17d0d9342e8ea795050d3b75b84c62d
 E97|King's Indian Defense: Orthodox Variation, Korchnoi Attack|d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7 Bd2|7eff464ddca56797a7735db0b390c9e0
@@ -3630,7 +3676,9 @@ B78|Sicilian Defense: Dragon Variation, Yugoslav Attack|e4 c5 Nf3 d6 d4 cxd4 Nxd
 B14|Caro-Kann Defense: Panov Attack|e4 c6 d4 d5 exd5 cxd5 c4 Nc6 Nc3 Nf6 Nf3 e6 cxd5 exd5 Bb5 Bd6 Bg5 O-O O-O|c157904d59e864038225fe7aabbbc229
 B17|Caro-Kann Defense: Karpov Variation, Modern Main Line|e4 c6 d4 d5 Nd2 dxe4 Nxe4 Nd7 Ng5 Ngf6 Bd3 e6 N1f3 Bd6 Qe2 h6 Ne4 Nxe4 Qxe4|b6e4240090d9c97f4e8f111dd3ef2723
 D34|Tarrasch Defense: Classical Variation, Réti Variation|d4 d5 c4 e6 Nc3 c5 cxd5 exd5 Nf3 Nc6 g3 Nf6 Bg2 Be7 O-O O-O dxc5 Bxc5 Na4|1cb51ad70558bcd794d296aa468f4309
+D48|Semi-Slav Defense: Meran Variation|d4 d5 c4 e6 Nc3 c6 e3 Nf6 Nf3 a6 Bd3 dxc4 Bxc4 b5 Bd3 c5 O-O Bb7 Qe2|c74eedefc83ef64bdeabc37c5a9a8d67
 D57|Queen's Gambit Declined: Lasker Defense, Main Line|d4 d5 c4 e6 Nc3 Be7 Nf3 Nf6 Bg5 h6 Bh4 O-O e3 Ne4 Bxe7 Qxe7 cxd5 Nxc3 bxc3|8b5a83ee52d50993365ab9e9c268acb4
+D36|Queen's Gambit Declined: Exchange Variation, Reshevsky Variation|d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 Nbd7 Nge2 O-O O-O Re8 Qc2|231473903c47e21ab0ccf9e3a1a72a75
 D40|Queen's Gambit Declined: Semi-Tarrasch Defense, Levenfish Variation|d4 d5 c4 e6 Nc3 Nf6 Nf3 c5 e3 Nc6 Bd3 Bd6 O-O O-O Qe2 Qe7 dxc5 Bxc5 e4|e843c9168137a5a4e4f237f84a537a3a
 D46|Semi-Slav Defense: Chigorin Defense|d4 d5 c4 c6 Nf3 e6 e3 Nf6 Nc3 Bd6 Bd3 dxc4 Bxc4 b5 Bd3 Nbd7 O-O O-O Qc2|a7c266488fa872760b3d1f89d9cfccb7
 D44|Semi-Slav Defense: Botvinnik Variation, Ekstrom Variation|d4 d5 c4 c6 Nf3 Nf6 Nc3 e6 Bg5 dxc4 e4 b5 e5 h6 Bh4 g5 exf6 gxh4 Ne5|2ddbb26d04833f0f11a508709ec00a33
@@ -3690,7 +3738,9 @@ B74|Sicilian Defense: Dragon Variation, Classical Variation, Tartakower Line|e4 
 B03|Alekhine Defense: Four Pawns Attack, Korchnoi Variation|e4 Nf6 e5 Nd5 d4 d6 c4 Nb6 f4 dxe5 fxe5 Bf5 Nc3 e6 Nf3 Be7 Be2 O-O O-O f6|659565c6fb4a3c7f674f5c27b45275e1
 D34|Queen's Gambit Declined: Tarrasch Defense, Stoltz Variation|d4 d5 c4 e6 Nf3 c5 cxd5 exd5 g3 Nc6 Bg2 Nf6 O-O Be7 Nc3 O-O Bg5 Be6 Rc1 b6|477f7ff833845fdbfeceb1b9c7b33b8d
 D34|Tarrasch Defense: Classical Variation, Petursson Variation|d4 d5 c4 e6 Nc3 c5 cxd5 exd5 Nf3 Nc6 g3 Nf6 Bg2 Be7 O-O O-O Bg5 cxd4 Nxd4 Re8|0e36cf784854f87dfc96f0243a182b35
+D48|Semi-Slav Defense: Meran Variation|d4 d5 c4 e6 Nc3 c6 e3 Nf6 Nf3 a6 Bd3 dxc4 Bxc4 b5 Bd3 c5 O-O Bb7 Qe2 Nbd7|dc8c7b616e113078ba818f6b6f0820f9
 D67|Queen's Gambit Declined: Orthodox Defense, Bd3 Line|d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 Nbd7 Rc1 c6 Bd3 dxc4 Bxc4 Nd5 Bxe7 Qxe7|6417007dc328f6eeffd06f42f1a1b19f
+D36|Queen's Gambit Declined: Exchange Variation, Reshevsky Variation|d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 Nbd7 Nge2 O-O O-O Re8 Qc2 Nf8|9e8900d353cc74027f84ce79fb2f9611
 D29|Queen's Gambit Accepted: Classical Defense, Alekhine System, Smyslov Variation|d4 d5 c4 dxc4 Nf3 Nf6 e3 e6 Bxc4 c5 O-O a6 Qe2 b5 Bb3 Bb7 Rd1 Nbd7 Nc3 Bd6|8327bd100c7dbad70667c0d3e3b74c0c
 E11|Bogo-Indian Defense: Retreat Variation|d4 Nf6 c4 e6 Nf3 d5 g3 Bb4 Bd2 Be7 Bg2 O-O O-O c6 Qc2 Nbd7 Bf4 b6 Nbd2 Ba6|a3644c7b06bd652481a9b73a4f9468f7
 A78|Benoni Defense: Classical Variation, Czerniak Defense|d4 Nf6 c4 e6 Nf3 c5 d5 exd5 cxd5 d6 Nc3 g6 e4 Bg7 Be2 O-O O-O Re8 Nd2 Na6|8701e1392fea0d448cdf515ae3ed9c41
@@ -3698,6 +3748,8 @@ A75|Benoni Defense: Classical Variation, Argentine Counterattack|d4 Nf6 c4 e6 Nf
 E09|Catalan Opening: Closed, Sokolsky Variation|d4 Nf6 c4 e6 g3 d5 Bg2 Be7 Nf3 O-O O-O Nbd7 Qc2 c6 Nbd2 b6 b3 a5 Bb2 Ba6|4d576566e987958b54a17ef767709181
 E08|Catalan Opening: Closed, Spassky Gambit|d4 Nf6 c4 e6 g3 Be7 Bg2 d5 Nf3 O-O O-O Nbd7 Qc2 c6 b3 b6 Rd1 Bb7 Nc3 b5|d855ecae7aace2d1bf8a022a36b72231
 D34|Tarrasch Defense: Classical Variation, Bogoljubow Variation|d4 Nf6 c4 e6 Nc3 c5 Nf3 d5 cxd5 exd5 g3 Nc6 Bg2 Be7 O-O O-O Bg5 Be6 Rc1 c4|94fc7aca92dc28bcb6e38cc175eee482
+A77|Benoni Defense: Classical Variation, Czerniak Defense, Tal Line|d4 Nf6 c4 c5 d5 e6 Nc3 exd5 cxd5 d6 e4 g6 Nf3 Bg7 Be2 O-O O-O Re8 Nd2 Nbd7|94852cf0a2df697fe219c37a08747e9c
+A69|Benoni Defense: Four Pawns Attack, Main Line|d4 Nf6 c4 c5 d5 e6 Nc3 exd5 cxd5 d6 e4 g6 f4 Bg7 Nf3 O-O Be2 Nbd7 O-O Re8|125ebd046e6b4330c0b1d793237f676e
 E63|King's Indian Defense: Fianchetto Variation, Panno Variation, Blockade Line|d4 Nf6 c4 g6 Nf3 Bg7 g3 O-O Bg2 d6 O-O Nc6 Nc3 a6 d5 Na5 Nd2 c5 Qc2 e5|6cde9bb9f763729d820f24004464ad8b
 D85|Grünfeld Defense: Exchange Variation, Modern Exchange Variation, Pawn Grab Line|d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Nf3 c5 Rb1 O-O Be2 Nc6 d5 Bxc3|f0e04c7a32a7aeb82cad99547d4d8de7
 E99|King's Indian Defense: Orthodox Variation, Classical System, Traditional Line|d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7 Ne1 Nd7 f3 f5|d29788b1a826e2788ebac7936f47f487
@@ -3724,8 +3776,11 @@ D46|Semi-Slav Defense: Chigorin Defense|d4 d5 c4 c6 Nc3 Nf6 e3 e6 Nf3 Nbd7 Bd3 d
 D49|Semi-Slav Defense: Meran Variation, Blumenfeld Variation|d4 d5 c4 c6 Nc3 Nf6 e3 e6 Nf3 Nbd7 Bd3 dxc4 Bxc4 b5 Bd3 a6 e4 c5 e5 cxd4 Nxb5|fbfdb254de431b43d7c37f788063ea83
 D44|Semi-Slav Defense: Botvinnik Variation, Szabo Variation|d4 Nf6 c4 e6 Nf3 d5 Nc3 c6 Bg5 dxc4 e4 b5 e5 h6 Bh4 g5 Nxg5 hxg5 Bxg5 Nbd7 Qf3|2e96555cd1d19b20e93167ed969afe1e
 D55|Queen's Gambit Declined: Anti-Tartakower Variation, Petrosian Variation|d4 Nf6 c4 e6 Nf3 d5 Nc3 Be7 Bg5 h6 Bxf6 Bxf6 e3 O-O Rc1 c6 Bd3 Nd7 O-O dxc4 Bxc4|b9e801c23ab856c7b993938ad9a93d40
+D36|Queen's Gambit Declined: Exchange Variation, Reshevsky Variation|d4 Nf6 c4 e6 Nc3 d5 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 Nbd7 Nge2 O-O O-O h6 Bh4 Re8 Qc2|84bd91eca6aacdce3d5be8c74431372b
 E59|Nimzo-Indian Defense: Normal Variation, Bernstein Defense|d4 Nf6 c4 e6 Nc3 Bb4 e3 O-O Bd3 d5 a3 Bxc3 bxc3 dxc4 Bxc4 c5 Nf3 Nc6 O-O Qc7 Qc2|434d6a51c24b5454b64e11bdcf22c8fd
 A79|Benoni Defense: Classical Variation, Czerniak Defense|d4 Nf6 c4 c5 d5 e6 Nc3 exd5 cxd5 d6 e4 g6 Nf3 Bg7 Be2 O-O O-O Re8 Nd2 Na6 f3|3fcb03dd723c188c0040819b6bfbf77d
+A69|Benoni Defense: Four Pawns Attack, Main Line|d4 Nf6 c4 c5 d5 e6 Nc3 exd5 cxd5 d6 e4 g6 f4 Bg7 Nf3 O-O Be2 Nbd7 O-O Re8 Nd2|f175d8e84c4300c86fb0ae7b3856a213
+A69|Benoni Defense: Four Pawns Attack, Main Line|d4 Nf6 c4 c5 d5 e6 Nc3 exd5 cxd5 d6 e4 g6 f4 Bg7 Nf3 O-O Be2 a6 a4 Re8 Nd2|264a80a12546e08f16890e9e9915668b
 A59|Benko Gambit Accepted: King Walk Variation|d4 Nf6 c4 c5 d5 b5 cxb5 a6 bxa6 g6 Nc3 Bxa6 Nf3 d6 e4 Bxf1 Kxf1 Bg7 g3 O-O Kg2|23313bb7c8fe5c39ec6b35c667cf315d
 D88|Grünfeld Defense: Exchange Variation, Spassky Variation|d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 c5 Ne2 Nc6 Be3 O-O O-O cxd4 cxd4|fd91a87512c276573feb23865b75a1a2
 D98|Grünfeld Defense: Russian Variation, Keres Variation|d4 Nf6 c4 g6 Nc3 d5 Nf3 Bg7 Qb3 dxc4 Qxc4 O-O e4 Bg4 Be3 Nfd7 Be2 Nb6 Qd3 Nc6 O-O-O|77ebf45017d88b7e3a6e7d89e4f45dab
