@@ -5,3 +5,4 @@ store
 test
 *.backup
 \#*
+artifacts
