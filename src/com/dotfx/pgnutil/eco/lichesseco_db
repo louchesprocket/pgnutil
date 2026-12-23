@@ -333,7 +333,7 @@ C25|Vienna Game: Max Lange Defense|e4 e5 Nc3 Nc6|ab6e3180fefaea5b3ef27b5ddd7ed7a
 C25|Vienna Game: Anderssen Defense|e4 e5 Nc3 Bc5|ec5513df28929455ded5914e4df020b8
 C26|Vienna Game: Falkbeer Variation|e4 e5 Nc3 Nf6|106fad9b6c7335e08950cd748a2206e7
 B01|Scandinavian Defense: Blackburne-Kloosterboer Gambit|e4 d5 exd5 c6|255d5627c1bfbc0aedb7dd7668253c31
-B01|Scandinavian Defense: Mieses-Kotroc Variation|e4 d5 exd5 Qxd5|e7a891e8e35baf6473c1019856aab6eb
+B01|Scandinavian Defense: Mieses-Kotrč Variation|e4 d5 exd5 Qxd5|e7a891e8e35baf6473c1019856aab6eb
 B01|Scandinavian Defense: Modern Variation|e4 d5 exd5 Nf6|82fd06974f2052f3f8227ed3fe6be3fa
 C00|French Defense|e4 e6 d4 d5|260c746973d4655690a3ef2739f6e850
 C00|French Defense: Franco-Sicilian Defense|e4 e6 d4 c5|40b378e4190ee348685750552ff14234
@@ -995,7 +995,6 @@ B15|Caro-Kann Defense|e4 c6 d4 d5 Nc3 dxe4|54a7611c367a8f1dd0d8341e54832aef
 B15|Caro-Kann Defense: Campomanes Attack|e4 c6 d4 d5 Nc3 Nf6|2cb45fe5906fd4e850d446da84e1f9fd
 B15|Caro-Kann Defense: Gurgenidze System|e4 c6 d4 d5 Nc3 g6|05c862c780f7baae79ebeee40a710ebe
 B12|Caro-Kann Defense: De Bruycker Defense|e4 c6 d4 Na6 Nc3 Nc7|cccad182b38e58466f2241826d0c4967
-B10|Caro-Kann Defense: Accelerated Panov Attack, Pseudo-Scandinavian|e4 c6 c4 d5 exd5 Qxd5|5a81dd153cfe835f8545931bbc8dd4f3
 B11|Caro-Kann Defense: Two Knights Attack, Mindeno Variation|e4 c6 Nc3 d5 Nf3 Bg4|6c2c6c9371e7ca2e40f2a3a2b214775d
 B00|Owen Defense: Hekili-Loa Gambit|e4 b6 d4 c5 dxc5 Nc6|cd22a0fecc62558925996da082de880a
 B00|Owen Defense: Wind Gambit|e4 b6 d4 Bb7 f3 e5|5adb0d537dd49b3e5c1be1e13d82900a
@@ -1272,7 +1271,7 @@ C15|French Defense: Winawer Variation, Delayed Exchange Variation|e4 e6 d4 d5 Nc
 C11|French Defense: Classical Variation, Steinitz Variation|e4 e6 d4 d5 Nc3 Nf6 e5|f6a234b018bbac5c4e23d146f2e3b807
 C11|French Defense: Classical Variation, Swiss Variation|e4 e6 d4 d5 Nc3 Nf6 Bd3|9d5ebd44a4b1e8117da8447443f4c154
 C11|French Defense: Henneberger Variation|e4 e6 d4 d5 Nc3 Nf6 Be3|62d5a06dfc1a1a83929c1531dbac4c4f
-C12|French Defense, Classical, 4. Bg5|e4 e6 d4 d5 Nc3 Nf6 Bg5|0376cf73175a796b00a66122d2e624f6
+C12|French Defense: Classical, 4. Bg5|e4 e6 d4 d5 Nc3 Nf6 Bg5|0376cf73175a796b00a66122d2e624f6
 C11|French Defense: Classical Variation, Delayed Exchange Variation|e4 e6 d4 d5 Nc3 Nf6 exd5|a205c3ad6222fa4771d8372f752ce8de
 C00|French Defense: Orthoschnapp Gambit|e4 e6 c4 d5 cxd5 exd5 Qb3|d098c3c21630960d29acd43bf6f5e708
 C00|French Defense: Wing Gambit|e4 e6 Nf3 d5 e5 c5 b4|2c8fc882c46cf8ded8c2b9be896639a8
@@ -1622,6 +1621,7 @@ B13|Caro-Kann Defense: Exchange Variation|e4 c6 d4 d5 exd5 cxd5 Nf3 Nc6|c0237f84
 B17|Caro-Kann Defense: Karpov Variation|e4 c6 d4 d5 Nd2 dxe4 Nxe4 Nd7|cee4a98e901f61ea11a56312942e79ef
 B18|Caro-Kann Defense: Classical Variation|e4 c6 d4 d5 Nd2 dxe4 Nxe4 Bf5|c048842e62e237fe91cf467dbb874b96
 B16|Caro-Kann Defense: Finnish Variation|e4 c6 d4 d5 Nd2 dxe4 Nxe4 h6|8cffd7eeb4cf5f08cb245fde08356220
+B10|Caro-Kann Defense: Accelerated Panov Attack, Pseudo-Scandinavian|e4 c6 c4 d5 exd5 cxd5 cxd5 Qxd5|78a06024196815cf3f45fa6d7c906f7a
 B10|Caro-Kann Defense: Accelerated Panov Attack, Modern Variation|e4 c6 c4 d5 exd5 cxd5 cxd5 Nf6|26f88d63dcae7b5f1e9868665509ed0d
 B11|Caro-Kann Defense: Two Knights Attack, Mindeno Variation, Exchange Line|e4 c6 Nc3 d5 Nf3 Bg4 h3 Bxf3|94e1a667107dabf25ff570d512937147
 B11|Caro-Kann Defense: Two Knights Attack, Mindeno Variation, Retreat Line|e4 c6 Nc3 d5 Nf3 Bg4 h3 Bh5|741f4f49861cdb84a261e544f0b152dc
